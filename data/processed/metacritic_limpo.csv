@@ -1,0 +1,607 @@
+url,titulo,data_lancamento,generos_site,generos_busca,classificacao,diretor,duracao_bruta,metascore,qtd_criticas,user_score,qtd_usuarios,duracao_min,user_score_100,divergencia_critica_publico,ano_lancamento,mes_lancamento,trimestre_lancamento
+https://www.metacritic.com/movie/focker-in-law/,Focker In-Law,2026-11-25,Comedy|Drama,action|comedy|documentary|drama|horror|sci-fi,PG-13,John Hamburg,1 h 45 m,40,32.0,4.9,68.0,105,49.0,-9.0,2026,11,4
+https://www.metacritic.com/movie/the-further-mis-adventures-of-cliff-booth/,The Further Mis-Adventures of Cliff Booth,2026-11-25,Action|Comedy|Crime|Drama|Thriller,action|comedy|documentary|drama|horror|sci-fi,R,David Fincher,2 h 20 m,68,49.0,7.1,39.0,140,71.0,-3.0,2026,11,4
+https://www.metacritic.com/movie/hexed/,Hexed,2026-11-25,Animation|Adventure|Comedy|Family|Fantasy,action|comedy|documentary|drama|horror|sci-fi,PG,Jason Hand|Fawn Veerasunthorn|Josie Trinidad,1 h 43 m,56,30.0,3.8,104.0,103,38.0,18.0,2026,11,4
+https://www.metacritic.com/movie/the-hunger-games-sunrise-on-the-reaping/,The Hunger Games: Sunrise on the Reaping,2026-11-20,Action|Adventure|Fantasy|Sci-Fi|Thriller,action|comedy|documentary|drama|horror|sci-fi,PG-13,Francis Lawrence,2 h 38 m,55,43.0,7.1,407.0,158,71.0,-16.0,2026,11,4
+https://www.metacritic.com/movie/i-play-rocky/,I Play Rocky,2026-11-06,Biography|Comedy|Drama|Sport,action|comedy|documentary|drama|horror|sci-fi,PG-13,Peter Farrelly,2 h 8 m,68,46.0,7.7,158.0,128,77.0,-9.0,2026,11,4
+https://www.metacritic.com/movie/paper-tiger-2026/,Paper Tiger,2026-11-13,Crime|Drama|Thriller,action|comedy|documentary|drama|horror|sci-fi,R,James Gray,1 h 55 m,81,40.0,7.0,39.0,115,70.0,11.0,2026,11,4
+https://www.metacritic.com/movie/ebenezer/,Ebenezer,2026-11-13,Adventure|Comedy|Drama|Fantasy|Thriller,action|comedy|documentary|drama|horror|sci-fi,PG-13,Ti West,1 h 55 m,46,38.0,7.6,215.0,115,76.0,-30.0,2026,11,4
+https://www.metacritic.com/movie/club-kid/,Club Kid,2026-11-06,Comedy|Drama,action|comedy|documentary|drama|horror|sci-fi,R,Jordan Firstman,2 h 2 m,81,36.0,7.4,25.0,122,74.0,7.0,2026,11,4
+https://www.metacritic.com/movie/wild-horse-nine/,Wild Horse Nine,2026-11-06,Action|Comedy|Crime|Drama|Thriller,action|comedy|documentary|drama|horror|sci-fi,R,Martin McDonagh,1 h 56 m,77,52.0,7.8,87.0,116,78.0,-1.0,2026,11,4
+https://www.metacritic.com/movie/way-of-the-warrior-kid/,Way of the Warrior Kid,2026-11-25,Action|Adventure|Comedy|Drama|Family|Thriller,action|comedy|drama,PG-13,McG,1 h 46 m,39,9.0,5.6,29.0,106,56.0,-17.0,2026,11,4
+https://www.metacritic.com/movie/how-to-rob-a-bank-2026/,How to Rob a Bank,2026-11-13,Action|Comedy|Crime|Drama|Thriller,action|comedy|drama,R,David Leitch,2 h 1 m,49,31.0,4.5,23.0,121,45.0,4.0,2026,11,4
+https://www.metacritic.com/movie/ghost-soldier/,Ghost Soldier,2026-11-11,Action|Thriller,action,PG-13,William Eubank,1 h 30 m,41,6.0,6.2,38.0,90,62.0,-21.0,2026,11,4
+https://www.metacritic.com/movie/godzilla-minus-zero/,Godzilla Minus Zero,2026-11-06,Action|Drama|Horror|Sci-Fi|Thriller,action|drama|horror|sci-fi,R,Takashi Yamazaki,1 h 59 m,74,44.0,8.3,270.0,119,83.0,-9.0,2026,11,4
+https://www.metacritic.com/movie/ramayana-rise-of-a-legend/,Ramayana: Rise of a Legend,2026-11-06,Action|Adventure|Drama|Fantasy,action|drama,PG-13,Nitesh Tiwari,2 h 45 m,58,9.0,8.0,149.0,165,80.0,-22.0,2026,11,4
+https://www.metacritic.com/movie/the-mongoose/,The Mongoose,2026-10-30,Action|Thriller,action,R,Mark Vanselow,1 h 38 m,49,5.0,5.5,12.0,98,55.0,-6.0,2026,10,4
+https://www.metacritic.com/movie/street-fighter-2026/,Street Fighter,2026-10-16,Action,action,PG-13,Kitao Sakurai,1 h 59 m,43,28.0,6.7,260.0,119,67.0,-24.0,2026,10,4
+https://www.metacritic.com/movie/sacrifice-2025/,Sacrifice,2026-10-16,Action|Adventure|Comedy|Drama|Thriller,action|comedy|drama,R,Romain Gavras,1 h 43 m,50,17.0,5.2,12.0,103,52.0,-2.0,2026,10,4
+https://www.metacritic.com/movie/masterplan/,Masterplan,2026-10-16,Action|Comedy|Crime|Thriller,action|comedy,TV-MA,Thomas Vincent,1 h 49 m,48,4.0,5.5,8.0,109,55.0,-7.0,2026,10,4
+https://www.metacritic.com/movie/the-beast-2026/,The Beast,2026-10-09,Action|Drama|Thriller,action|drama,R,Renny Harlin,1 h 39 m,47,4.0,5.8,5.0,99,58.0,-11.0,2026,10,4
+https://www.metacritic.com/movie/animals-2026/,Animals,2026-10-09,Action|Crime|Drama|Thriller,action|drama,R,Ben Affleck,1 h 46 m,33,21.0,3.8,52.0,106,38.0,-5.0,2026,10,4
+https://www.metacritic.com/movie/matchbox-the-movie/,Matchbox The Movie,2026-10-09,Action|Adventure|Comedy,action|comedy,PG-13,Sam Hargrave,2 h 6 m,34,12.0,4.9,32.0,126,49.0,-15.0,2026,10,4
+https://www.metacritic.com/movie/beware-boiuna/,Beware Boiúna,2026-10-02,Action|Horror|Thriller,action|horror,R,Mike P. Nelson,1 h 44 m,49,8.0,5.5,15.0,104,55.0,-6.0,2026,10,4
+https://www.metacritic.com/movie/forgotten-island/,Forgotten Island,2026-09-25,Animation|Action|Adventure|Comedy|Family|Fantasy|Music|Mystery,action|comedy,PG,Joel Crawford|Januel Mercado,1 h 38 m,74,30.0,7.2,92.0,98,72.0,2.0,2026,9,3
+https://www.metacritic.com/movie/heart-of-the-beast/,Heart of the Beast,2026-09-25,Action|Adventure|Drama|Thriller,action|drama,PG-13,David Ayer,1 h 41 m,66,32.0,7.5,113.0,101,75.0,-9.0,2026,9,3
+https://www.metacritic.com/movie/your-mother-your-mother-your-mother/,Your Mother Your Mother Your Mother,2026-09-25,Action|Crime|Drama|Thriller,action|drama,R,Bassam Tariq,1 h 51 m,82,36.0,6.0,49.0,111,60.0,22.0,2026,9,3
+https://www.metacritic.com/movie/the-weight/,The Weight,2026-09-18,Action|Adventure|Crime|Drama|Thriller|Western,action|drama,R,Padraic McKinley,1 h 55 m,70,28.0,7.0,25.0,115,70.0,0.0,2026,9,3
+https://www.metacritic.com/movie/runner-2026/,Runner,2026-09-11,Action|Comedy|Thriller,action|comedy,PG-13,Scott Waugh,1 h 37 m,55,15.0,5.7,48.0,97,57.0,-2.0,2026,9,3
+https://www.metacritic.com/movie/the-uprising-2026/,The Uprising,2026-09-11,Action|Drama|History|War,action|drama,R,Paul Greengrass,2 h 8 m,56,39.0,5.6,44.0,128,56.0,0.0,2026,9,3
+https://www.metacritic.com/movie/the-fix-2026/,The Fix,2026-09-11,Action|Thriller,action,R,Guy Moshe,2 h 21 m,37,7.0,6.1,9.0,141,61.0,-24.0,2026,9,3
+https://www.metacritic.com/movie/hope-2026/,Hope,2026-09-09,Action|Horror|Sci-Fi|Thriller,action|horror|sci-fi,R,Na Hong-jin,2 h 40 m,67,37.0,6.1,118.0,160,61.0,6.0,2026,9,3
+https://www.metacritic.com/movie/onslaught/,Onslaught,2026-09-04,Action|Horror|Sci-Fi|Thriller,action|horror|sci-fi,R,Adam Wingard,1 h 32 m,57,30.0,5.2,45.0,92,52.0,5.0,2026,9,3
+https://www.metacritic.com/movie/by-any-means/,By Any Means,2026-09-04,Action|Crime|Thriller,action,R,,1 h 47 m,50,20.0,5.9,28.0,107,59.0,-9.0,2026,9,3
+https://www.metacritic.com/movie/mayday-2026/,Mayday,2026-09-04,Action|Adventure|Comedy|Thriller,action|comedy,PG-13,John Francis Daley|Jonathan Goldstein,1 h 50 m,60,24.0,6.2,90.0,110,62.0,-2.0,2026,9,3
+https://www.metacritic.com/movie/the-runner-2026/,The Runner,2026-09-02,Action|Thriller,action,PG-13,Kevin Macdonald,1 h 24 m,28,14.0,2.6,79.0,84,26.0,2.0,2026,9,3
+https://www.metacritic.com/movie/colony/,Colony,2026-08-28,Action|Adventure|Crime|Fantasy|Horror|Mystery|Sci-Fi|Thriller,action|horror|sci-fi,R,Sang-ho Yeon,2 h 2 m,57,18.0,6.2,38.0,122,62.0,-5.0,2026,8,3
+https://www.metacritic.com/movie/the-dog-stars/,The Dog Stars,2026-08-28,Action|Sci-Fi|Thriller,action|sci-fi,R,Ridley Scott,1 h 58 m,49,46.0,5.3,112.0,118,53.0,-4.0,2026,8,3
+https://www.metacritic.com/movie/mutiny/,Mutiny,2026-08-21,Action|Crime|Thriller,action,R,Jean-François Richet,1 h 35 m,52,25.0,5.4,54.0,95,54.0,-2.0,2026,8,3
+https://www.metacritic.com/movie/paw-patrol-the-dino-movie/,PAW Patrol: The Dino Movie,2026-08-14,Animation|Action|Adventure|Comedy|Crime|Family|Fantasy|Sci-Fi,action|comedy|sci-fi,PG,Cal Brunker,1 h 28 m,47,4.0,7.1,14.0,88,71.0,-24.0,2026,8,3
+https://www.metacritic.com/movie/the-end-of-oak-street/,The End of Oak Street,2026-08-14,Action|Adventure|Sci-Fi,action|sci-fi,PG-13,David Robert Mitchell,1 h 39 m,69,52.0,5.7,316.0,99,57.0,12.0,2026,8,3
+https://www.metacritic.com/movie/the-last-house/,The Last House,2026-08-07,Action|Horror|Mystery|Sci-Fi|Thriller,action|horror|sci-fi,PG-13,Louis Leterrier,1 h 52 m,42,21.0,4.3,89.0,112,43.0,-1.0,2026,8,3
+https://www.metacritic.com/movie/spider-man-brand-new-day/,Spider-Man: Brand New Day,2026-07-31,Action|Adventure,action,PG-13,Destin Daniel Cretton,2 h 25 m,66,56.0,7.8,1294.0,145,78.0,-12.0,2026,7,3
+https://www.metacritic.com/movie/avatar-aang-the-last-airbender/,Avatar Aang: The Last Airbender,2026-07-25,Animation|Action|Adventure|Family|Fantasy|Mystery,action,PG,Lauren Montgomery|William Mata|Steve Ahn,1 h 39 m,68,13.0,8.0,169.0,99,80.0,-12.0,2026,7,3
+https://www.metacritic.com/movie/motor-city/,Motor City,2026-07-24,Action|Crime|Drama|Mystery|Thriller,action|drama,R,Potsy Ponciroli,1 h 43 m,63,18.0,5.4,40.0,103,54.0,9.0,2026,7,3
+https://www.metacritic.com/movie/the-odyssey-2026/,The Odyssey,2026-07-17,Action|Adventure|Drama|Fantasy,action|drama,R,Christopher Nolan,2 h 52 m,88,63.0,5.8,3617.0,172,58.0,30.0,2026,7,3
+https://www.metacritic.com/movie/young-washington/,Young Washington,2026-07-03,Action|Adventure|Biography|History|War,action,PG-13,Jon Erwin,2 h 5 m,49,13.0,6.0,56.0,125,60.0,-11.0,2026,7,3
+https://www.metacritic.com/movie/enola-holmes-3/,Enola Holmes 3,2026-07-01,Action|Adventure|Comedy|Crime|Drama|Mystery,action|comedy|drama,PG-13,Philip Barantini,1 h 45 m,58,17.0,4.6,86.0,105,46.0,12.0,2026,7,3
+https://www.metacritic.com/movie/supergirl-2026/,Supergirl,2026-06-26,Action|Adventure|Sci-Fi,action|sci-fi,PG-13,Craig Gillespie,1 h 48 m,50,56.0,4.9,644.0,108,49.0,1.0,2026,6,2
+https://www.metacritic.com/movie/lucky-strike/,Lucky Strike,2026-06-26,Action|Drama|Thriller|War,action|drama,R,Rod Lurie,1 h 42 m,50,9.0,5.0,11.0,102,50.0,0.0,2026,6,2
+https://www.metacritic.com/movie/the-get-out/,The Get Out,2026-06-26,Action|Thriller,action,R,Derrick Borte,1 h 51 m,49,6.0,5.5,6.0,111,55.0,-6.0,2026,6,2
+https://www.metacritic.com/movie/the-death-of-robin-hood/,The Death of Robin Hood,2026-06-19,Action|Adventure|Drama,action|drama,R,Michael Sarnoski,2 h 2 m,61,38.0,5.7,83.0,122,57.0,4.0,2026,6,2
+https://www.metacritic.com/movie/disclosure-day/,Disclosure Day,2026-06-12,Action|Mystery|Sci-Fi|Thriller,action|sci-fi,PG-13,Steven Spielberg,2 h 25 m,74,63.0,5.2,671.0,145,52.0,22.0,2026,6,2
+https://www.metacritic.com/movie/the-furious/,The Furious,2026-06-12,Action|Crime|Thriller,action,R,Kenji Tanigaki,1 h 53 m,85,21.0,7.2,125.0,113,72.0,13.0,2026,6,2
+https://www.metacritic.com/movie/stop-that-train/,Stop! That! Train!,2026-06-12,Action|Comedy,action|comedy,R,Adam Shankman,1 h 30 m,58,18.0,5.8,29.0,90,58.0,0.0,2026,6,2
+https://www.metacritic.com/movie/masters-of-the-universe-2026/,Masters of the Universe,2026-06-05,Action|Adventure|Fantasy|Sci-Fi,action|sci-fi,PG-13,Travis Knight,2 h 20 m,52,44.0,7.0,479.0,140,70.0,-18.0,2026,6,2
+https://www.metacritic.com/movie/another-world-2026/,Another World,2026-06-05,Animation|Action|Drama|Fantasy,action|drama,,Tommy Kai Chung Ng,1 h 50 m,74,5.0,6.8,4.0,110,68.0,6.0,2026,6,2
+https://www.metacritic.com/movie/star-wars-the-mandalorian-and-grogu/,Star Wars: The Mandalorian and Grogu,2026-05-22,Action|Adventure|Family|Fantasy|Sci-Fi,action|sci-fi,PG-13,Jon Favreau,2 h 12 m,53,53.0,6.1,585.0,132,61.0,-8.0,2026,5,2
+https://www.metacritic.com/movie/tom-clancys-jack-ryan-ghost-war/,Tom Clancy's Jack Ryan: Ghost War,2026-05-20,Action|Drama|Thriller,action|drama,R,Andrew Bernstein,1 h 45 m,38,15.0,4.5,63.0,105,45.0,-7.0,2026,5,2
+https://www.metacritic.com/movie/lifehack/,LifeHack,2026-05-15,Action|Crime|Thriller,action,R,Ronan Corrigan,1 h 36 m,72,12.0,7.7,6.0,96,77.0,-5.0,2026,5,2
+https://www.metacritic.com/movie/drivers-ed/,Driver's Ed,2026-05-15,Action|Comedy|Romance,action|comedy,R,Bobby Farrelly,1 h 38 m,45,9.0,5.3,4.0,98,53.0,-8.0,2026,5,2
+https://www.metacritic.com/movie/in-the-grey/,In the Grey,2026-05-15,Action|Crime|Thriller,action,R,Guy Ritchie,1 h 38 m,53,17.0,5.8,112.0,98,58.0,-5.0,2026,5,2
+https://www.metacritic.com/movie/mortal-kombat-ii/,Mortal Kombat II,2026-05-08,Action|Adventure|Fantasy|Sci-Fi,action|sci-fi,R,Simon McQuoid,1 h 56 m,46,35.0,6.7,374.0,116,67.0,-21.0,2026,5,2
+https://www.metacritic.com/movie/deep-water-2026/,Deep Water,2026-05-01,Action|Drama|Horror|Thriller,action|drama|horror,R,Renny Harlin,1 h 50 m,53,16.0,5.9,27.0,110,59.0,-6.0,2026,5,2
+https://www.metacritic.com/movie/one-spoon-of-chocolate/,One Spoon of Chocolate,2026-05-01,Action|Drama|Thriller,action|drama,R,RZA,1 h 52 m,38,5.0,6.0,5.0,112,60.0,-22.0,2026,5,2
+https://www.metacritic.com/movie/apex-2026/,Apex,2026-04-24,Action|Thriller,action,R,Baltasar Kormákur,1 h 35 m,58,23.0,5.3,128.0,95,53.0,5.0,2026,4,2
+https://www.metacritic.com/movie/fuze/,Fuze,2026-04-24,Action|Crime|Thriller|War,action,R,David Mackenzie,1 h 38 m,60,24.0,5.8,34.0,98,58.0,2.0,2026,4,2
+https://www.metacritic.com/movie/desert-warrior/,Desert Warrior,2026-04-24,Action|Adventure|Drama|History|War,action|drama,R,Rupert Wyatt,2 h 6 m,41,6.0,3.3,12.0,126,33.0,8.0,2026,4,2
+https://www.metacritic.com/movie/over-your-dead-body/,Over Your Dead Body,2026-04-24,Action|Comedy|Thriller,action|comedy,R,Jorma Taccone,1 h 45 m,53,18.0,6.1,36.0,105,61.0,-8.0,2026,4,2
+https://www.metacritic.com/movie/normal/,Normal,2026-04-17,Action|Crime|Thriller,action,R,Ben Wheatley,1 h 30 m,63,29.0,6.4,77.0,90,64.0,-1.0,2026,4,2
+https://www.metacritic.com/movie/balls-up/,Balls Up,2026-04-15,Action|Comedy|Crime|Sport,action|comedy,R,Peter Farrelly,1 h 44 m,34,8.0,3.7,35.0,104,37.0,-3.0,2026,4,2
+https://www.metacritic.com/movie/beast-2026/,Beast,2026-04-10,Action|Drama|Sport,action,R,Tyler Atkins,1 h 53 m,50,4.0,7.2,11.0,113,72.0,-22.0,2026,4,2
+https://www.metacritic.com/movie/exit-8/,Exit 8,2026-04-10,Action|Adventure|Horror|Mystery|Thriller,action|horror,PG-13,Genki Kawamura,1 h 35 m,71,31.0,6.4,116.0,95,64.0,7.0,2026,4,2
+https://www.metacritic.com/movie/they-will-kill-you/,They Will Kill You,2026-03-27,Action|Comedy|Horror|Thriller,action|comedy|horror,R,Kirill Sokolov,1 h 34 m,50,28.0,5.6,129.0,94,56.0,-6.0,2026,3,1
+https://www.metacritic.com/movie/mike-nick-nick-alice/,Mike & Nick & Nick & Alice,2026-03-27,Action|Comedy|Crime|Sci-Fi,action|comedy|sci-fi,R,BenDavid Grabinski,1 h 47 m,70,19.0,6.3,58.0,107,63.0,7.0,2026,3,1
+https://www.metacritic.com/movie/pretty-lethal/,Pretty Lethal,2026-03-25,Action|Horror|Thriller,action|horror,R,Vicky Jewson,1 h 28 m,51,15.0,4.7,26.0,88,47.0,4.0,2026,3,1
+https://www.metacritic.com/movie/protector/,Protector,2026-03-06,Action|Crime|Drama|Thriller,action,R,Adrian Grunberg,1 h 32 m,41,6.0,5.7,15.0,92,57.0,-16.0,2026,3,1
+https://www.metacritic.com/movie/war-machine-2026/,War Machine,2026-03-06,Action|Sci-Fi|Thriller,action|sci-fi,R,Patrick Hughes,1 h 46 m,54,11.0,6.4,202.0,106,64.0,-10.0,2026,3,1
+https://www.metacritic.com/movie/the-bluff/,The Bluff,2026-02-25,Action|Adventure|Drama|History|Thriller,action,R,Frank E. Flowers,1 h 43 m,61,8.0,4.3,48.0,103,43.0,18.0,2026,2,1
+https://www.metacritic.com/movie/redux-redux/,Redux Redux,2026-02-20,Action|Adventure|Crime|Drama|Fantasy|Horror|Sci-Fi|Thriller,action|horror|sci-fi,R,Kevin McManus|Matthew McManus,1 h 47 m,72,7.0,6.0,24.0,107,60.0,12.0,2026,2,1
+https://www.metacritic.com/movie/good-luck-have-fun-dont-die/,"Good Luck, Have Fun, Don't Die",2026-02-13,Action|Adventure|Comedy|Sci-Fi,action|comedy|sci-fi,R,Gore Verbinski,1 h 40 m,66,32.0,6.9,203.0,100,69.0,-3.0,2026,2,1
+https://www.metacritic.com/movie/goat-2026/,GOAT,2026-02-13,Animation|Action|Comedy|Family|Sport,action|comedy,PG,Tyree Dillihay|Adam Rosette,1 h 40 m,60,16.0,7.4,103.0,100,74.0,-14.0,2026,2,1
+https://www.metacritic.com/movie/scarlet-2025/,Scarlet,2026-02-06,Animation|Action|Adventure|Fantasy|Romance|Sci-Fi,action|sci-fi,PG-13,Mamoru Hosoda,1 h 51 m,56,20.0,6.2,22.0,111,62.0,-6.0,2026,2,1
+https://www.metacritic.com/movie/shelter-2026/,Shelter,2026-01-30,Action|Adventure|Thriller,action,R,Ric Roman Waugh,1 h 47 m,50,23.0,5.9,93.0,107,59.0,-9.0,2026,1,1
+https://www.metacritic.com/movie/the-wrecking-crew-2026/,The Wrecking Crew,2026-01-28,Action|Comedy|Crime|Mystery,action|comedy,R,Angel Manuel Soto,2 h 2 m,67,15.0,6.2,85.0,122,62.0,5.0,2026,1,1
+https://www.metacritic.com/movie/mercy-2026/,Mercy,2026-01-23,Action|Crime|Drama|Mystery|Sci-Fi|Thriller,action|sci-fi,PG-13,Timur Bekmambetov,1 h 39 m,34,35.0,5.1,177.0,99,51.0,-17.0,2026,1,1
+https://www.metacritic.com/movie/in-cold-light/,In Cold Light,2026-01-23,Action|Crime|Drama|Thriller,action,R,Maxime Giroux,1 h 36 m,49,5.0,3.6,5.0,96,36.0,13.0,2026,1,1
+https://www.metacritic.com/movie/the-rip/,The Rip,2026-01-16,Action|Crime|Drama|Mystery|Thriller,action,R,Joe Carnahan,2 h 13 m,63,32.0,6.2,212.0,133,62.0,1.0,2026,1,1
+https://www.metacritic.com/movie/all-you-need-is-kill-2025/,All You Need Is Kill,2026-01-16,Animation|Action|Sci-Fi,action|sci-fi,R,Ken'ichirô Akimoto|Yukinori Nakamura,1 h 22 m,64,12.0,6.9,21.0,82,69.0,-5.0,2026,1,1
+https://www.metacritic.com/movie/greenland-2-migration/,Greenland 2: Migration,2026-01-09,Action|Adventure|Sci-Fi|Thriller,action|sci-fi,PG-13,Ric Roman Waugh,1 h 38 m,49,19.0,4.6,82.0,98,46.0,3.0,2026,1,1
+https://www.metacritic.com/movie/anaconda-2025/,Anaconda,2025-12-25,Action|Adventure|Comedy,action|comedy,PG-13,Tom Gormican,1 h 39 m,43,33.0,5.1,169.0,99,51.0,-8.0,2025,12,4
+https://www.metacritic.com/movie/avatar-fire-and-ash/,Avatar: Fire and Ash,2025-12-19,Action|Adventure|Drama|Fantasy|Sci-Fi,action|sci-fi,PG-13,James Cameron,3 h 15 m,61,59.0,6.9,705.0,195,69.0,-8.0,2025,12,4
+https://www.metacritic.com/movie/dust-bunny/,Dust Bunny,2025-12-12,Action|Drama|Horror|Thriller,action|horror,R,Bryan Fuller,1 h 46 m,73,15.0,7.0,62.0,106,70.0,3.0,2025,12,4
+https://www.metacritic.com/movie/reflection-in-a-dead-diamond/,Reflection in a Dead Diamond,2025-12-05,Action|Mystery|Sci-Fi|Thriller,action|sci-fi,TV-MA,Hélène Cattet|Bruno Forzani,1 h 27 m,78,9.0,7.0,5.0,87,70.0,8.0,2025,12,4
+https://www.metacritic.com/movie/kill-bill-the-whole-bloody-affair/,Kill Bill: The Whole Bloody Affair,2025-12-05,Action|Crime|Thriller,action,,Quentin Tarantino,4 h 35 m,95,12.0,7.9,193.0,275,79.0,16.0,2025,12,4
+https://www.metacritic.com/movie/sisu-road-to-revenge/,Sisu: Road to Revenge,2025-11-21,Action|Thriller|War,action,R,Jalmari Helander,1 h 29 m,76,19.0,6.3,88.0,89,63.0,13.0,2025,11,4
+https://www.metacritic.com/movie/the-family-plan-2/,The Family Plan 2,2025-11-21,Action|Comedy|Family,action|comedy,PG-13,Simon Cellan Jones,1 h 46 m,38,8.0,4.6,30.0,106,46.0,-8.0,2025,11,4
+https://www.metacritic.com/movie/the-running-man-2025/,The Running Man,2025-11-14,Action|Adventure|Sci-Fi|Thriller,action|sci-fi,R,Edgar Wright,2 h 13 m,56,52.0,5.9,289.0,133,59.0,-3.0,2025,11,4
+https://www.metacritic.com/movie/sirat/,Sirât,2025-11-14,Action|Adventure|Drama|Music|Mystery|Thriller,action,R,Óliver Laxe,1 h 55 m,84,35.0,6.7,94.0,115,67.0,17.0,2025,11,4
+https://www.metacritic.com/movie/playdate/,Playdate,2025-11-12,Action|Comedy,action|comedy,PG-13,Luke Greenfield,1 h 33 m,20,6.0,4.6,44.0,93,46.0,-26.0,2025,11,4
+https://www.metacritic.com/movie/predator-badlands/,Predator: Badlands,2025-11-07,Action|Adventure|Sci-Fi|Thriller,action|sci-fi,PG-13,Dan Trachtenberg,1 h 47 m,71,43.0,6.4,589.0,107,64.0,7.0,2025,11,4
+https://www.metacritic.com/movie/baahubali-the-epic/,Baahubali: The Epic,2025-10-31,Action|Drama,action,,S.S. Rajamouli,3 h 50 m,79,4.0,8.1,8.0,230,81.0,-2.0,2025,10,4
+https://www.metacritic.com/movie/chainsaw-man---the-movie-reze-arc/,Chainsaw Man - The Movie: Reze Arc,2025-10-24,Animation|Action|Adventure|Comedy|Fantasy|Romance|Thriller,action,R,Tatsuya Yoshihara,1 h 40 m,71,13.0,8.8,337.0,100,88.0,-17.0,2025,10,4
+https://www.metacritic.com/movie/tron-ares/,TRON: Ares,2025-10-10,Action|Adventure|Sci-Fi,action|sci-fi,PG-13,Joachim Rønning,1 h 59 m,48,49.0,6.2,394.0,119,62.0,-14.0,2025,10,4
+https://www.metacritic.com/movie/the-smashing-machine/,The Smashing Machine,2025-10-03,Action|Biography|Drama|History|Sport,action,R,Benny Safdie,2 h 3 m,65,56.0,5.6,130.0,123,56.0,9.0,2025,10,4
+https://www.metacritic.com/movie/play-dirty/,Play Dirty,2025-10-01,Action|Crime|Drama|Thriller,action,R,Shane Black,2 h 5 m,46,15.0,4.9,48.0,125,49.0,-3.0,2025,10,4
+https://www.metacritic.com/movie/dead-of-winter-2025/,Dead of Winter,2025-09-26,Action|Thriller,action,R,Brian Kirk,1 h 37 m,69,14.0,6.9,40.0,97,69.0,0.0,2025,9,3
+https://www.metacritic.com/movie/demon-slayer--kimetsu-no-yaiba--the-movie-infinity-castle/,Demon Slayer -Kimetsu no Yaiba- The Movie: Infinity Castle,2025-09-12,Animation|Action|Adventure|Fantasy|Horror|Thriller,action|horror,R,Haruo Sotozaki|Hikaru Kondô,2 h 30 m,67,11.0,8.0,263.0,150,80.0,-13.0,2025,9,3
+https://www.metacritic.com/movie/the-toxic-avenger-2023/,The Toxic Avenger,2025-08-29,Action|Comedy|Horror|Sci-Fi,action|horror|sci-fi,R,Macon Blair,1 h 42 m,65,21.0,5.5,61.0,102,55.0,10.0,2025,8,3
+https://www.metacritic.com/movie/relay/,Relay,2025-08-22,Action|Drama|Thriller,action,R,David Mackenzie,1 h 52 m,70,28.0,6.7,62.0,112,67.0,3.0,2025,8,3
+https://www.metacritic.com/movie/eenie-meanie/,Eenie Meanie,2025-08-22,Action|Comedy|Drama|Thriller,action,R,Shawn Simmons,1 h 34 m,47,10.0,4.7,25.0,94,47.0,0.0,2025,8,3
+https://www.metacritic.com/movie/nobody-2/,Nobody 2,2025-08-15,Action|Comedy|Crime|Thriller,action,R,Timo Tjahjanto,1 h 29 m,59,32.0,5.9,174.0,89,59.0,0.0,2025,8,3
+https://www.metacritic.com/movie/red-sonja-2025/,Red Sonja,2025-08-13,Action|Adventure|Drama|Fantasy|Thriller,action,R,M.J. Bassett,1 h 50 m,41,6.0,2.3,43.0,110,23.0,18.0,2025,8,3
+https://www.metacritic.com/movie/the-pickup/,The Pickup,2025-08-06,Action|Comedy|Crime,action,R,Tim Story,1 h 34 m,38,14.0,4.1,31.0,94,41.0,-3.0,2025,8,3
+https://www.metacritic.com/movie/the-naked-gun/,The Naked Gun,2025-08-01,Action|Comedy|Crime,action,PG-13,Akiva Schaffer,1 h 25 m,75,48.0,6.5,372.0,85,65.0,10.0,2025,8,3
+https://www.metacritic.com/movie/the-bad-guys-2/,The Bad Guys 2,2025-08-01,Animation|Action|Adventure|Comedy|Crime|Family|Mystery,action,PG,Pierre Perifel|JP Sans,1 h 44 m,64,23.0,7.7,117.0,104,77.0,-13.0,2025,8,3
+https://www.metacritic.com/movie/she-rides-shotgun/,She Rides Shotgun,2025-08-01,Action|Drama|Thriller,action,R,Nick Rowland,2 h,74,12.0,5.9,33.0,120,59.0,15.0,2025,8,3
+https://www.metacritic.com/movie/war-of-the-worlds-2025/,War of the Worlds,2025-07-30,Action|Adventure|Sci-Fi|Thriller,action|sci-fi,PG-13,Rich Lee,2 h 25 m,6,7.0,2.0,143.0,145,20.0,-14.0,2025,7,3
+https://www.metacritic.com/movie/ick/,Ick,2025-07-27,Action|Comedy|Horror|Sci-Fi,action|horror|sci-fi,R,Joseph Kahn,1 h 27 m,67,8.0,4.5,4.0,87,45.0,22.0,2025,7,3
+https://www.metacritic.com/movie/the-fantastic-four-first-steps/,The Fantastic Four: First Steps,2025-07-25,Action|Adventure|Sci-Fi,action|sci-fi,PG-13,Matt Shakman,1 h 55 m,65,54.0,6.5,912.0,115,65.0,0.0,2025,7,3
+https://www.metacritic.com/movie/cloud/,Cloud,2025-07-18,Action|Crime|Drama|Thriller,action,,Kiyoshi Kurosawa,2 h 4 m,76,25.0,7.3,20.0,124,73.0,3.0,2025,7,3
+https://www.metacritic.com/movie/superman-2025/,Superman,2025-07-11,Action|Adventure|Sci-Fi,action|sci-fi,PG-13,James Gunn,2 h 9 m,68,58.0,7.1,2340.0,129,71.0,-3.0,2025,7,3
+https://www.metacritic.com/movie/40-acres/,40 Acres,2025-07-02,Action|Drama|Fantasy|Thriller,action,R,R.T. Thorne,1 h 53 m,74,19.0,5.9,29.0,113,59.0,15.0,2025,7,3
+https://www.metacritic.com/movie/the-old-guard-2/,The Old Guard 2,2025-07-02,Action|Adventure|Fantasy|Thriller,action,R,Victoria Mahoney,1 h 45 m,44,22.0,4.0,99.0,105,40.0,4.0,2025,7,3
+https://www.metacritic.com/movie/heads-of-state/,Heads of State,2025-07-02,Action|Adventure|Comedy|Thriller,action,PG-13,Ilya Naishuller,1 h 56 m,57,19.0,6.0,126.0,116,60.0,-3.0,2025,7,3
+https://www.metacritic.com/movie/jurassic-world-rebirth/,Jurassic World Rebirth,2025-07-02,Action|Adventure|Sci-Fi|Thriller,action|sci-fi,PG-13,Gareth Edwards,2 h 13 m,50,55.0,5.3,632.0,133,53.0,-3.0,2025,7,3
+https://www.metacritic.com/movie/m3gan-20/,M3GAN 2.0,2025-06-27,Action|Horror|Sci-Fi|Thriller,action|horror|sci-fi,PG-13,Gerard Johnstone,2 h,54,42.0,5.9,169.0,120,59.0,-5.0,2025,6,2
+https://www.metacritic.com/movie/ice-road-vengeance/,Ice Road: Vengeance,2025-06-27,Action|Adventure|Thriller,action,TV-14,Jonathan Hensleigh,1 h 35 m,37,5.0,4.5,20.0,95,45.0,-8.0,2025,6,2
+https://www.metacritic.com/movie/bride-hard/,Bride Hard,2025-06-20,Action|Comedy,action,R,Simon West,1 h 45 m,23,13.0,2.1,14.0,105,21.0,2.0,2025,6,2
+https://www.metacritic.com/movie/kpop-demon-hunters/,KPop Demon Hunters,2025-06-20,Animation|Action|Adventure|Comedy|Family|Fantasy|Music|Musical,action,PG,Chris Appelhans|Maggie Kang,1 h 35 m,77,10.0,7.6,541.0,95,76.0,1.0,2025,6,2
+https://www.metacritic.com/movie/how-to-train-your-dragon-2025/,How to Train Your Dragon,2025-06-13,Action|Adventure|Comedy|Drama|Family|Fantasy,action,PG,Dean DeBlois,2 h 5 m,61,43.0,7.5,339.0,125,75.0,-14.0,2025,6,2
+https://www.metacritic.com/movie/the-unholy-trinity/,The Unholy Trinity,2025-06-13,Action|Adventure|Crime|Drama|Western,action,R,Richard Gray,1 h 35 m,48,9.0,5.3,20.0,95,53.0,-5.0,2025,6,2
+https://www.metacritic.com/movie/deep-cover-2025/,Deep Cover,2025-06-12,Action|Comedy|Crime,action,R,Tom Kingsley,1 h 49 m,67,10.0,6.6,55.0,109,66.0,1.0,2025,6,2
+https://www.metacritic.com/movie/ballerina/,Ballerina,2025-06-06,Action|Adventure|Crime|Drama|Thriller,action,R,Len Wiseman,2 h 4 m,59,49.0,6.5,379.0,124,65.0,-6.0,2025,6,2
+https://www.metacritic.com/movie/predator-killer-of-killers/,Predator: Killer of Killers,2025-06-06,Animation|Action|Adventure|Sci-Fi|Thriller,action|sci-fi,R,Dan Trachtenberg|Joshua Wassung,1 h 30 m,78,18.0,7.3,229.0,90,73.0,5.0,2025,6,2
+https://www.metacritic.com/movie/karate-kid-legends/,Karate Kid: Legends,2025-05-30,Action|Drama|Family|Sport,action,PG-13,Jonathan Entwistle,1 h 58 m,51,36.0,5.8,115.0,118,58.0,-7.0,2025,5,2
+https://www.metacritic.com/movie/the-phoenician-scheme/,The Phoenician Scheme,2025-05-30,Action|Comedy|Crime|Drama|Thriller,action,PG-13,Wes Anderson,1 h 41 m,70,53.0,6.6,176.0,101,66.0,4.0,2025,5,2
+https://www.metacritic.com/movie/tornado/,Tornado,2025-05-30,Action|Drama|Thriller,action,R,John Maclean,1 h 31 m,57,17.0,5.1,14.0,91,51.0,6.0,2025,5,2
+https://www.metacritic.com/movie/mission-impossible-the-final-reckoning/,Mission: Impossible – The Final Reckoning,2025-05-23,Action|Adventure|Thriller,action,PG-13,Christopher McQuarrie,2 h 49 m,67,57.0,6.8,499.0,169,68.0,-1.0,2025,5,2
+https://www.metacritic.com/movie/lilo-stitch-2025/,Lilo & Stitch,2025-05-23,Action|Adventure|Comedy|Drama|Family|Fantasy|Sci-Fi,action|sci-fi,PG,Dean Fleischer Camp,1 h 48 m,53,40.0,5.0,329.0,108,50.0,3.0,2025,5,2
+https://www.metacritic.com/movie/fountain-of-youth/,Fountain of Youth,2025-05-23,Action|Adventure|Fantasy|Mystery,action,PG-13,Guy Ritchie,2 h 5 m,41,24.0,5.1,107.0,125,51.0,-10.0,2025,5,2
+https://www.metacritic.com/movie/watch-the-skies/,Watch the Skies,2025-05-09,Action|Adventure|Mystery|Sci-Fi,action|sci-fi,PG-13,Victor Danell,1 h 55 m,52,4.0,6.3,4.0,115,63.0,-11.0,2025,5,2
+https://www.metacritic.com/movie/shadow-force/,Shadow Force,2025-05-09,Action|Drama|Thriller,action,R,Joe Carnahan,1 h 44 m,27,6.0,2.8,13.0,104,28.0,-1.0,2025,5,2
+https://www.metacritic.com/movie/fight-or-flight/,Fight or Flight,2025-05-09,Action|Comedy,action,R,James Madigan,1 h 41 m,59,22.0,5.8,52.0,101,58.0,1.0,2025,5,2
+https://www.metacritic.com/movie/thunderbolts/,Thunderbolts*,2025-05-02,Action|Adventure|Crime|Drama|Fantasy|Sci-Fi,action|sci-fi,PG-13,Jake Schreier,2 h 7 m,68,53.0,7.1,865.0,127,71.0,-3.0,2025,5,2
+https://www.metacritic.com/movie/havoc/,Havoc,2025-04-25,Action|Crime|Drama|Mystery|Thriller,action,TV-MA,Gareth Evans,1 h 45 m,57,24.0,5.1,162.0,105,51.0,6.0,2025,4,2
+https://www.metacritic.com/movie/the-accountant-2/,The Accountant 2,2025-04-25,Action|Crime|Drama|Mystery|Thriller,action,R,Gavin O'Connor,2 h 5 m,58,42.0,6.2,183.0,125,62.0,-4.0,2025,4,2
+https://www.metacritic.com/movie/bullet-train-explosion/,Bullet Train Explosion,2025-04-23,Action|Crime|Drama|Thriller,action,TV-14,Shinji Higuchi,2 h 14 m,63,5.0,5.9,15.0,134,59.0,4.0,2025,4,2
+https://www.metacritic.com/movie/warfare/,Warfare,2025-04-11,Action|Drama|War,action,R,Alex Garland|Ray Mendoza,1 h 35 m,78,43.0,7.4,261.0,95,74.0,4.0,2025,4,2
+https://www.metacritic.com/movie/the-amateur/,The Amateur,2025-04-11,Action|Thriller,action,PG-13,James Hawes,2 h 2 m,52,37.0,6.1,165.0,122,61.0,-9.0,2025,4,2
+https://www.metacritic.com/movie/gunslingers/,Gunslingers,2025-04-11,Action|Drama|Western,action,R,Brian Skiba,1 h 44 m,20,6.0,4.2,6.0,104,42.0,-22.0,2025,4,2
+https://www.metacritic.com/movie/g20/,G20,2025-04-10,Action|Thriller,action,R,Patricia Riggen,1 h 48 m,52,18.0,4.0,101.0,108,40.0,12.0,2025,4,2
+https://www.metacritic.com/movie/a-minecraft-movie/,A Minecraft Movie,2025-04-04,Action|Adventure|Comedy|Family|Fantasy,action,PG,Jared Hess,1 h 41 m,45,40.0,5.5,1051.0,101,55.0,-10.0,2025,4,2
+https://www.metacritic.com/movie/william-tell/,William Tell,2025-04-04,Action|Biography|Drama|History|War,action,R,Nick Hamm,2 h 13 m,52,12.0,5.8,6.0,133,58.0,-6.0,2025,4,2
+https://www.metacritic.com/movie/freaky-tales/,Freaky Tales,2025-04-04,Action|Adventure|Comedy|Crime|Drama|Music,action,R,Anna Boden|Ryan Fleck,1 h 46 m,58,30.0,5.6,40.0,106,56.0,2.0,2025,4,2
+https://www.metacritic.com/movie/a-working-man/,A Working Man,2025-03-28,Action|Thriller,action,R,David Ayer,1 h 56 m,52,31.0,5.9,148.0,116,59.0,-7.0,2025,3,1
+https://www.metacritic.com/movie/baby-invasion/,Baby Invasion,2025-03-21,Action|Horror|Sci-Fi|Thriller,action|sci-fi,,Harmony Korine,1 h 20 m,36,8.0,3.7,6.0,80,37.0,-1.0,2025,3,1
+https://www.metacritic.com/movie/ash/,Ash,2025-03-21,Action|Adventure|Horror|Mystery|Sci-Fi|Thriller,action|sci-fi,R,Flying Lotus,1 h 35 m,63,16.0,4.8,68.0,95,48.0,15.0,2025,3,1
+https://www.metacritic.com/movie/novocaine-2025/,Novocaine,2025-03-14,Action|Comedy|Crime|Thriller,action,R,Dan Berk|Robert Olsen,1 h 50 m,58,38.0,6.0,192.0,110,60.0,-2.0,2025,3,1
+https://www.metacritic.com/movie/the-electric-state/,The Electric State,2025-03-14,Action|Adventure|Comedy|Drama|Sci-Fi,action|sci-fi,PG-13,Anthony Russo|Joe Russo,2 h 8 m,30,37.0,4.6,284.0,128,46.0,-16.0,2025,3,1
+https://www.metacritic.com/movie/steps/,Steps,2026-11-20,Animation|Adventure|Comedy|Family|Fantasy|Musical,comedy,PG,John Ripa|Alyce Tzue,1 h 42 m,55,12.0,5.5,68.0,102,55.0,0.0,2026,11,4
+https://www.metacritic.com/movie/madden/,Madden,2026-11-18,Biography|Comedy|Drama|Sport,comedy|drama,R,David O. Russell,1 h 50 m,26,22.0,4.9,70.0,110,49.0,-23.0,2026,11,4
+https://www.metacritic.com/movie/guarding-stars/,Guarding Stars,2026-11-18,Comedy|Drama|Romance,comedy|drama,TV-14,Elizabeth Allen Rosenbaum,1 h 50 m,55,4.0,5.7,9.0,110,57.0,-2.0,2026,11,4
+https://www.metacritic.com/movie/the-cat-in-the-hat-2026/,The Cat in the Hat,2026-11-06,Animation|Adventure|Comedy|Family|Fantasy,comedy,PG,Alessandro Carloni|Erica Rivinoja,1 h 47 m,46,16.0,5.6,26.0,107,56.0,-10.0,2026,11,4
+https://www.metacritic.com/movie/sctv-the-greatest-show-youve-never-heard-of/,SCTV: The Greatest Show You've Never Heard Of,2026-10-30,Documentary|Comedy,comedy|documentary,TV-14,Jason Hehir,1 h 28 m,85,4.0,7.6,5.0,88,76.0,9.0,2026,10,4
+https://www.metacritic.com/movie/junk-2024/,Junk,2026-10-23,Comedy|Drama,comedy|drama,,Jack Begert,1 h 50 m,53,11.0,3.8,4.0,110,38.0,15.0,2026,10,4
+https://www.metacritic.com/movie/wicker/,Wicker,2026-10-23,Comedy|Drama|Fantasy|Romance,comedy|drama,R,Alex Huston Fischer|Eleanor Wilson,1 h 45 m,70,39.0,6.2,41.0,105,62.0,8.0,2026,10,4
+https://www.metacritic.com/movie/ali-g-who-iz-i/,Ali G: Who Iz I?,2026-10-23,Comedy,comedy,R,Sacha Baron Cohen,1 h 29 m,37,15.0,4.6,65.0,89,46.0,-9.0,2026,10,4
+https://www.metacritic.com/movie/you-can-see-everything/,You Can See Everything,2026-10-16,Documentary|Biography|Comedy|Crime,comedy|documentary,R,Nathan Fielder|Lance Oppenheim,2 h 54 m,97,52.0,8.3,344.0,174,83.0,14.0,2026,10,4
+https://www.metacritic.com/movie/norm-the-tale-of-norm-macdonald/,Norm: The Tale of Norm MacDonald,2026-10-16,Documentary|Biography|Comedy,comedy|documentary,R,Judd Apatow,2 h 6 m,81,5.0,7.6,7.0,126,76.0,5.0,2026,10,4
+https://www.metacritic.com/movie/misty-green/,Misty Green,2026-10-09,Comedy|Drama,comedy|drama,R,Chris Rock,1 h 43 m,66,32.0,6.0,13.0,103,60.0,6.0,2026,10,4
+https://www.metacritic.com/movie/lady-2025/,Lady,2026-10-02,Comedy|Drama,comedy|drama,,Samuel Abrahams,1 h 37 m,82,7.0,6.0,7.0,97,60.0,22.0,2026,10,4
+https://www.metacritic.com/movie/digger-2026/,Digger,2026-10-02,Comedy|Drama,comedy|drama,R,Alejandro G. Iñárritu,2 h 8 m,46,60.0,7.4,314.0,128,74.0,-28.0,2026,10,4
+https://www.metacritic.com/movie/the-incomer/,The Incomer,2026-09-25,Comedy|Drama|Fantasy,comedy|drama,R,Louis Paxton,1 h 42 m,62,16.0,7.6,11.0,102,76.0,-14.0,2026,9,3
+https://www.metacritic.com/movie/charlie-harper/,Charlie Harper,2026-09-25,Comedy|Romance,comedy,R,Tom Dean|Mac Eldridge,1 h 42 m,51,9.0,5.4,7.0,102,54.0,-3.0,2026,9,3
+https://www.metacritic.com/movie/ha-chan-shake-your-booty/,"Ha-Chan, Shake Your Booty!",2026-09-25,Comedy|Drama|Fantasy|Music|Romance|Sci-Fi,comedy|drama|sci-fi,R,Josef Kubota Wladyka,2 h 2 m,71,23.0,7.8,5.0,122,78.0,-7.0,2026,9,3
+https://www.metacritic.com/movie/primetime/,Primetime,2026-09-25,Biography|Comedy|Crime|Drama|Thriller,comedy|drama,R,Lance Oppenheim,1 h 50 m,68,54.0,6.6,147.0,110,66.0,2.0,2026,9,3
+https://www.metacritic.com/movie/the-love-hypothesis/,The Love Hypothesis,2026-09-23,Comedy|Romance,comedy,R,Claire Scanlon,1 h 50 m,59,8.0,7.2,34.0,110,72.0,-13.0,2026,9,3
+https://www.metacritic.com/movie/shaun-the-sheep-the-beast-of-mossy-bottom/,Shaun the Sheep: The Beast of Mossy Bottom,2026-09-18,Animation|Adventure|Comedy|Family|Horror,comedy|horror,PG,Steve Cox|Matthew Walker,1 h 31 m,80,18.0,7.3,24.0,91,73.0,7.0,2026,9,3
+https://www.metacritic.com/movie/the-history-of-concrete/,The History of Concrete,2026-09-18,Documentary|Comedy|History,comedy|documentary,,John Wilson,1 h 40 m,82,24.0,8.0,21.0,100,80.0,2.0,2026,9,3
+https://www.metacritic.com/movie/bad-apples/,Bad Apples,2026-09-18,Comedy|Mystery|Thriller,comedy,R,Jonatan Etzler,1 h 40 m,63,16.0,7.0,16.0,100,70.0,-7.0,2026,9,3
+https://www.metacritic.com/movie/best-of-the-best-2026/,Best of the Best,2026-09-18,Comedy|Drama,comedy|drama,PG-13,Lena Khan,1 h 52 m,71,6.0,4.9,37.0,112,49.0,22.0,2026,9,3
+https://www.metacritic.com/movie/practical-magic-2/,Practical Magic 2,2026-09-11,Comedy|Fantasy|Romance,comedy,PG-13,Susanne Bier,2 h 10 m,44,41.0,4.4,53.0,130,44.0,0.0,2026,9,3
+https://www.metacritic.com/movie/call-my-agent!-the-movie/,Call My Agent! The Movie,2026-09-10,Comedy|Drama,comedy|drama,TV-MA,Émilie Noblet,1 h 57 m,76,11.0,6.1,7.0,117,61.0,15.0,2026,9,3
+https://www.metacritic.com/movie/tom-and-jerry-forbidden-compass/,Tom and Jerry: Forbidden Compass,2026-09-04,Animation|Adventure|Comedy|Family|Fantasy|Musical,comedy,PG,Gang Zhang,1 h 44 m,24,4.0,6.7,7.0,104,67.0,-43.0,2026,9,3
+https://www.metacritic.com/movie/finding-emily/,Finding Emily,2026-08-28,Comedy|Romance,comedy,PG-13,Alicia MacDonald,1 h 51 m,60,24.0,6.9,14.0,111,69.0,-9.0,2026,8,3
+https://www.metacritic.com/movie/coyote-vs-acme/,Coyote vs. Acme,2026-08-28,Animation|Adventure|Comedy|Family|Fantasy,comedy,PG,Dave Green,1 h 43 m,77,46.0,8.1,259.0,103,81.0,-4.0,2026,8,3
+https://www.metacritic.com/movie/filipinana/,Filipiñana,2026-08-28,Comedy|Drama|Mystery,comedy|drama,,Rafael Manuel,1 h 40 m,82,14.0,7.8,6.0,100,78.0,4.0,2026,8,3
+https://www.metacritic.com/movie/idiots/,Idiots,2026-08-28,Comedy|Crime,comedy,R,Macon Blair,1 h 38 m,62,18.0,5.5,20.0,98,55.0,7.0,2026,8,3
+https://www.metacritic.com/movie/buddy-2026/,Buddy,2026-08-28,Comedy|Fantasy|Horror|Thriller,comedy|horror,R,Casper Kelly,1 h 35 m,68,23.0,6.6,88.0,95,66.0,2.0,2026,8,3
+https://www.metacritic.com/movie/dreams-in-nightmares/,Dreams in Nightmares,2026-08-21,Comedy|Drama|Thriller,comedy|drama,,Shatara Michelle Ford,2 h 8 m,86,9.0,8.4,5.0,128,84.0,2.0,2026,8,3
+https://www.metacritic.com/movie/how-to-divorce-during-the-war/,How to Divorce During the War,2026-08-21,Comedy|Drama,comedy|drama,,Andrius Blazevicius,1 h 48 m,74,7.0,5.3,4.0,108,53.0,21.0,2026,8,3
+https://www.metacritic.com/movie/spa-weekend/,Spa Weekend,2026-08-21,Comedy,comedy,R,Jon Lucas|Scott Moore,1 h 37 m,33,17.0,2.5,11.0,97,25.0,8.0,2026,8,3
+https://www.metacritic.com/movie/the-wrong-girls/,The Wrong Girls,2026-08-14,Comedy|Crime|Drama,comedy|drama,R,Dylan Meyer,1 h 39 m,59,20.0,4.4,19.0,99,44.0,15.0,2026,8,3
+https://www.metacritic.com/movie/nimrods/,Nimrods,2026-08-14,Comedy|Drama|Music,comedy|drama,R,Lee Kirk,1 h 42 m,55,11.0,7.6,12.0,102,76.0,-21.0,2026,8,3
+https://www.metacritic.com/movie/olmo/,Olmo,2026-08-07,Comedy|Drama,comedy|drama,,Fernando Eimbcke,1 h 24 m,78,7.0,6.4,5.0,84,64.0,14.0,2026,8,3
+https://www.metacritic.com/movie/late-fame/,Late Fame,2026-08-07,Comedy|Drama,comedy|drama,,Kent Jones,1 h 36 m,77,29.0,3.8,4.0,96,38.0,39.0,2026,8,3
+https://www.metacritic.com/movie/tony/,Tony,2026-08-07,Biography|Comedy|Drama,comedy|drama,R,Matt Johnson,1 h 46 m,75,51.0,6.8,65.0,106,68.0,7.0,2026,8,3
+https://www.metacritic.com/movie/super-troopers-3/,Super Troopers 3,2026-08-07,Comedy|Crime|Mystery,comedy,R,Jay Chandrasekhar,1 h 40 m,37,9.0,4.7,27.0,100,47.0,-10.0,2026,8,3
+https://www.metacritic.com/movie/teenage-sex-and-death-at-camp-miasma/,Teenage Sex and Death at Camp Miasma,2026-08-07,Comedy|Drama|Horror|Romance|Thriller,comedy|drama|horror,R,Jane Schoenbrun,1 h 52 m,89,48.0,6.2,108.0,112,62.0,27.0,2026,8,3
+https://www.metacritic.com/movie/ice-cream-man/,Ice Cream Man,2026-08-07,Comedy|Horror|Thriller,comedy|horror,,Eli Roth,1 h 26 m,33,20.0,2.7,69.0,86,27.0,6.0,2026,8,3
+https://www.metacritic.com/movie/cookie-queens/,Cookie Queens,2026-08-07,Documentary|Comedy|Family,comedy|documentary,G,Alysa Nahmias,1 h 31 m,70,9.0,8.5,4.0,91,85.0,-15.0,2026,8,3
+https://www.metacritic.com/movie/one-night-only/,One Night Only,2026-08-07,Comedy|Romance,comedy,R,Will Gluck,1 h 42 m,42,36.0,4.8,46.0,102,48.0,-6.0,2026,8,3
+https://www.metacritic.com/movie/i-want-your-sex/,I Want Your Sex,2026-07-31,Comedy|Romance,comedy,R,Gregg Araki,1 h 30 m,67,39.0,5.2,39.0,90,52.0,15.0,2026,7,3
+https://www.metacritic.com/movie/rosebush-pruning/,Rosebush Pruning,2026-07-24,Comedy|Drama|Thriller,comedy|drama,,Karim Aïnouz,1 h 37 m,45,17.0,4.7,9.0,97,47.0,-2.0,2026,7,3
+https://www.metacritic.com/movie/a-sad-and-beautiful-world/,A Sad and Beautiful World,2026-07-24,Comedy|Drama|Romance,comedy|drama,,Cyril Aris,1 h 50 m,72,8.0,6.6,5.0,110,66.0,6.0,2026,7,3
+https://www.metacritic.com/movie/the-dink/,The Dink,2026-07-24,Comedy|Romance|Sport,comedy,PG-13,Josh Greenbaum,1 h 42 m,57,22.0,6.3,26.0,102,63.0,-6.0,2026,7,3
+https://www.metacritic.com/movie/72-hours-2026/,72 Hours,2026-07-24,Comedy,comedy,R,Tim Story,1 h 45 m,41,15.0,4.4,31.0,105,44.0,-3.0,2026,7,3
+https://www.metacritic.com/movie/moana-2026/,Moana,2026-07-10,Adventure|Comedy|Family|Fantasy|Musical,comedy,PG,Thomas Kail,1 h 55 m,42,40.0,3.7,146.0,115,37.0,5.0,2026,7,3
+https://www.metacritic.com/movie/gail-daughtry-and-the-celebrity-sex-pass/,Gail Daughtry and the Celebrity Sex Pass,2026-07-10,Comedy,comedy,R,David Wain,1 h 33 m,67,29.0,5.4,31.0,93,54.0,13.0,2026,7,3
+https://www.metacritic.com/movie/minions-and-monsters/,Minions & Monsters,2026-07-01,Animation|Adventure|Comedy|Family,comedy,PG,Pierre Coffin|Patrick Delage,1 h 30 m,70,30.0,6.6,168.0,90,66.0,4.0,2026,7,3
+https://www.metacritic.com/movie/the-invite/,The Invite,2026-06-26,Comedy|Drama,comedy|drama,R,Olivia Wilde,1 h 47 m,82,47.0,7.1,258.0,107,71.0,11.0,2026,6,2
+https://www.metacritic.com/movie/little-brother-2026/,Little Brother,2026-06-26,Comedy,comedy,R,Matt Spicer,1 h 42 m,52,11.0,4.3,23.0,102,43.0,9.0,2026,6,2
+https://www.metacritic.com/movie/jackass-best-and-last/,jackass: best and last,2026-06-26,Documentary|Comedy,comedy|documentary,R,Jeff Tremaine,1 h 32 m,63,30.0,6.0,64.0,92,60.0,3.0,2026,6,2
+https://www.metacritic.com/movie/toy-story-5/,Toy Story 5,2026-06-19,Animation|Adventure|Comedy|Family|Fantasy,comedy,PG,Andrew Stanton|McKenna Harris,1 h 42 m,73,55.0,7.0,394.0,102,70.0,3.0,2026,6,2
+https://www.metacritic.com/movie/voicemails-for-isabelle/,Voicemails for Isabelle,2026-06-19,Comedy|Drama|Romance,comedy|drama,TV-14,Leah McKendrick,1 h 58 m,62,12.0,6.3,36.0,118,63.0,-1.0,2026,6,2
+https://www.metacritic.com/movie/maddies-secret/,Maddie's Secret,2026-06-19,Comedy|Drama,comedy|drama,,John Early,1 h 38 m,74,17.0,7.6,14.0,98,76.0,-2.0,2026,6,2
+https://www.metacritic.com/movie/scary-movie-6/,Scary Movie,2026-06-05,Comedy|Horror,comedy|horror,R,Michael Tiddes,1 h 35 m,38,27.0,5.9,275.0,95,59.0,-21.0,2026,6,2
+https://www.metacritic.com/movie/office-romance/,Office Romance,2026-06-05,Comedy|Romance,comedy,R,Ol Parker,1 h 54 m,52,22.0,4.8,37.0,114,48.0,4.0,2026,6,2
+https://www.metacritic.com/movie/savage-house/,Savage House,2026-06-05,Comedy|Drama,comedy|drama,R,Peter Glanz,1 h 53 m,54,6.0,7.0,5.0,113,70.0,-16.0,2026,6,2
+https://www.metacritic.com/movie/mexico-86-2026/,México 86,2026-06-05,Documentary|Comedy|Drama|History|Sport,comedy|documentary|drama,TV-MA,Gabriel Ripstein,1 h 35 m,52,4.0,7.3,8.0,95,73.0,-21.0,2026,6,2
+https://www.metacritic.com/movie/the-last-viking/,The Last Viking,2026-05-29,Animation|Comedy|Crime|Drama,comedy|drama,,Anders Thomas Jensen,1 h 56 m,75,10.0,6.4,14.0,116,64.0,11.0,2026,5,2
+https://www.metacritic.com/movie/power-ballad/,Power Ballad,2026-05-29,Comedy|Drama|Music|Musical,comedy|drama,R,John Carney,1 h 38 m,67,35.0,6.7,31.0,98,67.0,0.0,2026,5,2
+https://www.metacritic.com/movie/the-breadwinner-2026/,The Breadwinner,2026-05-29,Comedy|Family,comedy,PG,Eric Appel,1 h 39 m,33,14.0,5.2,34.0,99,52.0,-19.0,2026,5,2
+https://www.metacritic.com/movie/i-love-boosters/,I Love Boosters,2026-05-22,Adventure|Comedy|Crime|Drama|Sci-Fi|Thriller,comedy|drama|sci-fi,R,Boots Riley,1 h 55 m,70,40.0,5.8,57.0,115,58.0,12.0,2026,5,2
+https://www.metacritic.com/movie/ladies-first-2026/,Ladies First,2026-05-22,Comedy,comedy,R,Thea Sharrock,1 h 30 m,38,11.0,5.1,61.0,90,51.0,-13.0,2026,5,2
+https://www.metacritic.com/movie/the-sheep-detectives/,The Sheep Detectives,2026-05-08,Animation|Comedy|Family|Mystery,comedy,PG,Kyle Balda,1 h 49 m,72,37.0,7.6,211.0,109,76.0,-4.0,2026,5,2
+https://www.metacritic.com/movie/remarkably-bright-creatures/,Remarkably Bright Creatures,2026-05-08,Comedy|Drama,comedy|drama,PG-13,Olivia Newman,1 h 51 m,55,20.0,6.8,62.0,111,68.0,-13.0,2026,5,2
+https://www.metacritic.com/movie/animal-farm/,Animal Farm,2026-05-01,Animation|Adventure|Comedy|Drama|Family|Fantasy|Mystery,comedy|drama,PG,Andy Serkis,1 h 36 m,27,18.0,2.0,67.0,96,20.0,7.0,2026,5,2
+https://www.metacritic.com/movie/swapped/,Swapped,2026-05-01,Animation|Adventure|Comedy|Family|Fantasy,comedy,PG,Nathan Greno,1 h 42 m,56,11.0,6.9,59.0,102,69.0,-13.0,2026,5,2
+https://www.metacritic.com/movie/the-devil-wears-prada-2/,The Devil Wears Prada 2,2026-05-01,Comedy|Drama,comedy|drama,PG-13,David Frankel,1 h 59 m,63,57.0,5.9,244.0,119,59.0,4.0,2026,5,2
+https://www.metacritic.com/movie/the-last-one-for-the-road/,The Last One for the Road,2026-05-01,Comedy|Crime|Drama,comedy|drama,,Francesco Sossai,1 h 40 m,68,7.0,7.5,6.0,100,75.0,-7.0,2026,5,2
+https://www.metacritic.com/movie/mile-end-kicks/,Mile End Kicks,2026-04-17,Comedy|Drama|Music|Romance,comedy|drama,R,Chandler Levack,1 h 45 m,72,11.0,6.6,9.0,105,66.0,6.0,2026,4,2
+https://www.metacritic.com/movie/roommates/,Roommates,2026-04-17,Comedy,comedy,R,Chandler Levack,1 h 47 m,57,5.0,4.6,7.0,107,46.0,11.0,2026,4,2
+https://www.metacritic.com/movie/erupcja/,Erupcja,2026-04-17,Comedy|Drama|Romance,comedy,,Pete Ohs,1 h 11 m,72,21.0,6.5,6.0,71,65.0,7.0,2026,4,2
+https://www.metacritic.com/movie/outcome/,Outcome,2026-04-10,Comedy|Crime|Drama|Mystery|Thriller,comedy,R,Jonah Hill,1 h 23 m,37,20.0,3.3,45.0,83,33.0,4.0,2026,4,2
+https://www.metacritic.com/movie/the-christophers/,The Christophers,2026-04-10,Comedy|Drama,comedy,R,Steven Soderbergh,1 h 40 m,79,42.0,6.6,35.0,100,66.0,13.0,2026,4,2
+https://www.metacritic.com/movie/you-me-tuscany/,"You, Me & Tuscany",2026-04-10,Comedy|Romance,comedy,PG-13,Kat Coiro,1 h 44 m,53,31.0,6.1,24.0,104,61.0,-8.0,2026,4,2
+https://www.metacritic.com/movie/pizza-movie/,Pizza Movie,2026-04-03,Comedy,comedy,TV-MA,Nick Kocher|Brian McElhaney,1 h 32 m,64,9.0,6.6,27.0,92,66.0,-2.0,2026,4,2
+https://www.metacritic.com/movie/the-drama/,The Drama,2026-04-03,Comedy|Drama|Romance,comedy,R,Kristoffer Borgli,1 h 45 m,59,52.0,6.7,282.0,105,67.0,-8.0,2026,4,2
+https://www.metacritic.com/movie/the-super-mario-galaxy-movie/,The Super Mario Galaxy Movie,2026-04-01,Animation|Adventure|Comedy|Family|Fantasy,comedy,PG,Aaron Horvath|Michael Jelenic|Pierre Leduc|Fabien Polack,1 h 38 m,37,45.0,7.6,1794.0,98,76.0,-39.0,2026,4,2
+https://www.metacritic.com/movie/fantasy-life/,Fantasy Life,2026-03-27,Comedy|Drama|Romance,comedy,R,Matthew Shear,1 h 31 m,72,11.0,6.8,4.0,91,68.0,4.0,2026,3,1
+https://www.metacritic.com/movie/our-hero-balthazar/,"Our Hero, Balthazar",2026-03-27,Comedy|Drama|Thriller,comedy,R,Oscar Boyson,1 h 36 m,71,8.0,7.1,8.0,96,71.0,0.0,2026,3,1
+https://www.metacritic.com/movie/kontinental-25/,Kontinental '25,2026-03-27,Comedy|Drama,comedy,,Radu Jude,1 h 49 m,78,15.0,7.0,4.0,109,70.0,8.0,2026,3,1
+https://www.metacritic.com/movie/forbidden-fruits/,Forbidden Fruits,2026-03-27,Comedy|Horror,comedy|horror,R,Meredith Alloway,1 h 43 m,56,9.0,4.8,16.0,103,48.0,8.0,2026,3,1
+https://www.metacritic.com/movie/yes-2025/,Yes,2026-03-27,Comedy|Drama,comedy,,Nadav Lapid,2 h 29 m,85,17.0,3.7,6.0,149,37.0,48.0,2026,3,1
+https://www.metacritic.com/movie/ready-or-not-2-here-i-come/,Ready or Not 2: Here I Come,2026-03-20,Comedy|Horror|Thriller,comedy|horror,R,Matt Bettinelli-Olpin|Tyler Gillett,1 h 48 m,58,34.0,6.3,117.0,108,63.0,-5.0,2026,3,1
+https://www.metacritic.com/movie/project-hail-mary/,Project Hail Mary,2026-03-20,Adventure|Comedy|Sci-Fi,comedy|sci-fi,PG-13,Phil Lord|Christopher Miller,2 h 36 m,77,60.0,8.2,1454.0,156,82.0,-5.0,2026,3,1
+https://www.metacritic.com/movie/andre-is-an-idiot/,André Is an Idiot,2026-03-06,Documentary|Biography|Comedy,comedy|documentary,,Tony Benna,1 h 28 m,78,13.0,5.2,6.0,88,52.0,26.0,2026,3,1
+https://www.metacritic.com/movie/hoppers/,Hoppers,2026-03-06,Animation|Adventure|Comedy|Family|Sci-Fi,comedy|sci-fi,PG,Daniel Chong,1 h 44 m,73,47.0,7.3,248.0,104,73.0,0.0,2026,3,1
+https://www.metacritic.com/movie/how-to-make-a-killing/,How to Make a Killing,2026-02-20,Comedy|Drama|Thriller,comedy,R,John Patton Ford,1 h 45 m,49,41.0,6.1,67.0,105,61.0,-12.0,2026,2,1
+https://www.metacritic.com/movie/by-design/,By Design,2026-02-13,Comedy|Drama|Sci-Fi,comedy|sci-fi,,Amanda Kramer,1 h 32 m,60,15.0,5.3,6.0,92,53.0,7.0,2026,2,1
+https://www.metacritic.com/movie/nirvanna-the-band-the-show-the-movie/,Nirvanna the Band the Show the Movie,2026-02-13,Adventure|Comedy|Sci-Fi,comedy|sci-fi,R,Matt Johnson,1 h 35 m,80,26.0,8.0,57.0,95,80.0,0.0,2026,2,1
+https://www.metacritic.com/movie/honey-bunch/,Honey Bunch,2026-02-13,Comedy|Drama|Fantasy|Horror|Sci-Fi|Thriller,comedy|horror|sci-fi,,Dusty Mancinelli|Madeleine Sims-Fewer,1 h 53 m,71,7.0,6.0,7.0,113,60.0,11.0,2026,2,1
+https://www.metacritic.com/movie/cold-storage/,Cold Storage,2026-02-13,Comedy|Horror|Sci-Fi,comedy|horror|sci-fi,R,Jonny Campbell,1 h 38 m,64,12.0,6.0,63.0,98,60.0,4.0,2026,2,1
+https://www.metacritic.com/movie/pillion/,Pillion,2026-02-06,Comedy|Drama|Romance,comedy,R,Harry Lighton,1 h 47 m,85,39.0,6.9,75.0,107,69.0,16.0,2026,2,1
+https://www.metacritic.com/movie/solo-mio/,Solo Mio,2026-02-06,Comedy|Romance,comedy,PG,Charles Kinnane|Daniel Kinnane,1 h 36 m,48,8.0,7.2,34.0,96,72.0,-24.0,2026,2,1
+https://www.metacritic.com/movie/relationship-goals/,Relationship Goals,2026-02-04,Comedy|Romance,comedy,PG-13,Linda Mendoza,1 h 31 m,37,4.0,5.8,4.0,91,58.0,-21.0,2026,2,1
+https://www.metacritic.com/movie/paying-for-it/,Paying for It,2026-01-30,Comedy|Drama,comedy,,Sook-Yin Lee,1 h 25 m,82,4.0,7.6,8.0,85,76.0,6.0,2026,1,1
+https://www.metacritic.com/movie/the-moment-2026/,The Moment,2026-01-30,Comedy|Drama|Thriller,comedy,R,Aidan Zamiri,1 h 43 m,53,36.0,5.2,44.0,103,52.0,1.0,2026,1,1
+https://www.metacritic.com/movie/a-poet/,A Poet,2026-01-30,Comedy|Drama,comedy,,Simón Mesa Soto,2 h,85,13.0,8.2,19.0,120,82.0,3.0,2026,1,1
+https://www.metacritic.com/movie/the-love-that-remains/,The Love That Remains,2026-01-30,Comedy|Drama|Family,comedy,,Hlynur Pálmason,1 h 49 m,76,16.0,7.5,11.0,109,75.0,1.0,2026,1,1
+https://www.metacritic.com/movie/a-useful-ghost/,A Useful Ghost,2026-01-16,Comedy|Drama|Fantasy|Horror|Thriller,comedy|horror,,Ratchapoom Boonbunchachoke,2 h 10 m,84,13.0,7.6,10.0,130,76.0,8.0,2026,1,1
+https://www.metacritic.com/movie/people-we-meet-on-vacation/,People We Meet on Vacation,2026-01-09,Comedy|Romance,comedy,PG-13,Brett Haley,1 h 57 m,50,14.0,5.5,36.0,117,55.0,-5.0,2026,1,1
+https://www.metacritic.com/movie/no-other-choice/,No Other Choice,2025-12-25,Comedy|Crime|Drama|Thriller,comedy,R,Park Chan-wook,2 h 19 m,86,46.0,7.6,183.0,139,76.0,10.0,2025,12,4
+https://www.metacritic.com/movie/marty-supreme/,Marty Supreme,2025-12-25,Comedy|Drama|Sport,comedy,R,Josh Safdie,2 h 29 m,89,58.0,6.9,511.0,149,69.0,20.0,2025,12,4
+https://www.metacritic.com/movie/father-mother-sister-brother/,Father Mother Sister Brother,2025-12-24,Comedy|Drama,comedy,R,Jim Jarmusch,1 h 50 m,76,34.0,6.4,37.0,110,64.0,12.0,2025,12,4
+https://www.metacritic.com/movie/the-spongebob-movie-search-for-squarepants/,The SpongeBob Movie: Search for Squarepants,2025-12-19,Animation|Adventure|Comedy|Family|Fantasy,comedy,PG,Derek Drymon,1 h 28 m,65,17.0,5.8,74.0,88,58.0,7.0,2025,12,4
+https://www.metacritic.com/movie/is-this-thing-on/,Is This Thing On?,2025-12-19,Comedy|Drama,comedy,R,Bradley Cooper,2 h 1 m,72,46.0,6.4,54.0,121,64.0,8.0,2025,12,4
+https://www.metacritic.com/movie/ella-mccay/,Ella McCay,2025-12-12,Comedy|Drama,comedy,PG-13,James L. Brooks,1 h 55 m,39,36.0,4.2,32.0,115,42.0,-3.0,2025,12,4
+https://www.metacritic.com/movie/merv/,Merv,2025-12-10,Comedy|Romance,comedy,PG,Jessica Swale,1 h 45 m,40,7.0,4.3,6.0,105,43.0,-3.0,2025,12,4
+https://www.metacritic.com/movie/fackham-hall/,Fackham Hall,2025-12-05,Comedy,comedy,R,Jim O'Hanlon,1 h 37 m,54,11.0,6.8,44.0,97,68.0,-14.0,2025,12,4
+https://www.metacritic.com/movie/oh-what-fun/,Oh. What. Fun.,2025-12-03,Comedy,comedy,PG-13,Michael Showalter,1 h 46 m,38,12.0,3.4,25.0,106,34.0,4.0,2025,12,4
+https://www.metacritic.com/movie/tinsel-town/,Tinsel Town,2025-11-28,Comedy,comedy,TV-PG,Chris Foggin,1 h 35 m,60,4.0,5.0,7.0,95,50.0,10.0,2025,11,4
+https://www.metacritic.com/movie/zootopia-2/,Zootopia 2,2025-11-26,Animation|Adventure|Comedy|Crime|Family|Mystery,comedy,PG,Jared Bush|Byron Howard,1 h 47 m,73,39.0,7.5,382.0,107,75.0,-2.0,2025,11,4
+https://www.metacritic.com/movie/wake-up-dead-man-a-knives-out-mystery/,Wake Up Dead Man: A Knives Out Mystery,2025-11-26,Comedy|Crime|Drama|Mystery|Thriller,comedy,PG-13,Rian Johnson,2 h 24 m,80,59.0,7.3,378.0,144,73.0,7.0,2025,11,4
+https://www.metacritic.com/movie/jingle-bell-heist/,Jingle Bell Heist,2025-11-26,Comedy|Crime|Romance,comedy,TV-14,Michael Fimognari,1 h 36 m,58,5.0,5.7,17.0,96,57.0,1.0,2025,11,4
+https://www.metacritic.com/movie/eternity-2025/,Eternity,2025-11-26,Comedy|Drama|Fantasy|Romance,comedy,PG-13,David Freyne,1 h 52 m,58,36.0,6.9,77.0,112,69.0,-11.0,2025,11,4
+https://www.metacritic.com/movie/the-best-you-can/,The Best You Can,2025-11-25,Comedy|Drama|Romance,comedy,R,Michael J. Weithorn,1 h 43 m,55,7.0,6.3,6.0,103,63.0,-8.0,2025,11,4
+https://www.metacritic.com/movie/rental-family/,Rental Family,2025-11-21,Comedy|Drama,comedy,PG-13,Hikari,1 h 43 m,64,39.0,7.5,125.0,103,75.0,-11.0,2025,11,4
+https://www.metacritic.com/movie/champagne-problems/,Champagne Problems,2025-11-19,Comedy|Romance,comedy,TV-14,Mark Steven Johnson,1 h 31 m,50,4.0,6.3,4.0,91,63.0,-13.0,2025,11,4
+https://www.metacritic.com/movie/jay-kelly/,Jay Kelly,2025-11-14,Comedy|Drama,comedy,R,Noah Baumbach,2 h 12 m,67,51.0,6.1,121.0,132,61.0,6.0,2025,11,4
+https://www.metacritic.com/movie/in-your-dreams/,In Your Dreams,2025-11-14,Animation|Adventure|Comedy|Family|Fantasy,comedy,PG,Alexander Woo|Erik Benson,1 h 30 m,61,10.0,6.5,20.0,90,65.0,-4.0,2025,11,4
+https://www.metacritic.com/movie/14th/,14th,2026-11-27,Documentary|History|News,documentary,R,Ava DuVernay,1 h 40 m,77,12.0,4.4,7.0,100,44.0,33.0,2026,11,4
+https://www.metacritic.com/movie/avedon/,Avedon,2026-11-11,Documentary|Biography,documentary,R,Ron Howard,1 h 44 m,81,12.0,8.0,5.0,104,80.0,1.0,2026,11,4
+https://www.metacritic.com/movie/one-in-a-million/,One in a Million,2026-10-21,Documentary|Biography|Family,documentary,,Itab Azzam|Jack Macinnes,1 h 40 m,85,7.0,6.3,4.0,100,63.0,22.0,2026,10,4
+https://www.metacritic.com/movie/once-upon-a-time-in-harlem/,Once Upon a Time in Harlem,2026-10-16,Documentary|Biography|Family|History|Music,documentary,PG-13,David Greaves|Liani Greaves|William Greaves,1 h 40 m,96,23.0,8.5,10.0,100,85.0,11.0,2026,10,4
+https://www.metacritic.com/movie/musk/,Musk,2026-10-09,Documentary|Animation|Biography|History,documentary,R,Alex Gibney,3 h 52 m,77,22.0,6.5,31.0,232,65.0,12.0,2026,10,4
+https://www.metacritic.com/movie/my-undesirable-friends-part-ii---exile/,My Undesirable Friends: Part II - Exile,2026-10-09,Documentary,documentary,,Julia Loktev|Anna Nemzer,5 h 55 m,93,11.0,8.4,5.0,355,84.0,9.0,2026,10,4
+https://www.metacritic.com/movie/the-last-first-winter-k2/,The Last First: Winter K2,2026-10-02,Documentary|Adventure,documentary,,Amir Bar-Lev,1 h 38 m,72,9.0,7.8,5.0,98,78.0,-6.0,2026,10,4
+https://www.metacritic.com/movie/naza/,NAZA,2026-09-30,Documentary|War,documentary,,Yuval Abraham|Rachel Szor,1 h 20 m,93,28.0,7.3,44.0,80,73.0,20.0,2026,9,3
+https://www.metacritic.com/movie/oasis-dont-look-back-in-anger/,Oasis: Don’t Look Back in Anger,2026-09-11,Documentary|Music,documentary,R,Will Lovelace|Dylan Southern,2 h 2 m,81,23.0,7.2,23.0,122,72.0,9.0,2026,9,3
+https://www.metacritic.com/movie/black-zombie/,Black Zombie,2026-09-11,Documentary|History|Horror|Thriller,documentary|horror,,Maya Annik Bedward,1 h 30 m,84,8.0,8.0,4.0,90,80.0,4.0,2026,9,3
+https://www.metacritic.com/movie/the-oldest-person-in-the-world/,The Oldest Person in the World,2026-09-10,Documentary,documentary,,Sam Green,1 h 27 m,75,10.0,9.0,5.0,87,90.0,-15.0,2026,9,3
+https://www.metacritic.com/movie/boorman-and-the-devil/,Boorman and the Devil,2026-08-28,Documentary|Biography,documentary,,David Kittredge,1 h 52 m,79,13.0,7.8,4.0,112,78.0,1.0,2026,8,3
+https://www.metacritic.com/movie/american-doctor/,American Doctor,2026-08-14,Documentary|News|War,documentary,,Poh Si Teng,1 h 31 m,85,14.0,9.3,8.0,91,93.0,-8.0,2026,8,3
+https://www.metacritic.com/movie/remake/,Remake,2026-07-10,Documentary,documentary,,Ross McElwee,1 h 54 m,94,22.0,6.6,19.0,114,66.0,28.0,2026,7,3
+https://www.metacritic.com/movie/earth-wind-fire-to-be-celestial-vs-thats-the-weight-of-the-world/,"Earth, Wind & Fire (To Be Celestial vs. That's the Weight of the World)",2026-06-07,Documentary|Music,documentary,TV-MA,Questlove,1 h 59 m,94,6.0,5.6,21.0,119,56.0,38.0,2026,6,2
+https://www.metacritic.com/movie/with-hasan-in-gaza/,With Hasan in Gaza,2026-05-29,Documentary,documentary,,Kamal Aljafari,1 h 46 m,81,4.0,9.3,4.0,106,93.0,-12.0,2026,5,2
+https://www.metacritic.com/movie/marty-life-is-short/,"Marty, Life Is Short",2026-05-12,Documentary|Biography,documentary,TV-14,Lawrence Kasdan,1 h 39 m,68,8.0,8.1,10.0,99,81.0,-13.0,2026,5,2
+https://www.metacritic.com/movie/billie-eilish---hit-me-hard-and-soft-the-tour-live-in-3d/,Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-08,Documentary|Music,documentary,PG-13,James Cameron|Billie Eilish,1 h 54 m,73,23.0,5.2,42.0,114,52.0,21.0,2026,5,2
+https://www.metacritic.com/movie/iron-maiden-burning-ambition/,Iron Maiden: Burning Ambition,2026-05-07,Documentary|Biography|History|Music,documentary,,Malcolm Venville,1 h 46 m,64,4.0,7.7,6.0,106,77.0,-13.0,2026,5,2
+https://www.metacritic.com/movie/our-land-nuestra-tierra/,Our Land (Nuestra Tierra),2026-05-01,Documentary|Crime|History|Thriller,documentary,,Lucrecia Martel,1 h 59 m,86,16.0,6.3,7.0,119,63.0,23.0,2026,5,2
+https://www.metacritic.com/movie/everyone-is-lying-to-you-for-money/,Everyone Is Lying to You for Money,2026-04-17,Documentary,documentary,,Ben McKenzie,1 h 30 m,72,6.0,8.0,6.0,90,80.0,-8.0,2026,4,2
+https://www.metacritic.com/movie/lorne/,Lorne,2026-04-17,Documentary|Biography,documentary,R,Morgan Neville,1 h 41 m,57,14.0,6.5,13.0,101,65.0,-8.0,2026,4,2
+https://www.metacritic.com/movie/fiume-o-morte/,Fiume o morte!,2026-04-10,Documentary|History,documentary,,Igor Bezinovic,1 h 52 m,85,9.0,7.7,6.0,112,77.0,8.0,2026,4,2
+https://www.metacritic.com/movie/the-ai-doc-or-how-i-became-an-apocaloptimist/,The AI Doc: Or How I Became an Apocaloptimist,2026-03-27,Documentary|Animation,documentary,PG-13,Daniel Roher|Charlie Tyrell,1 h 43 m,65,10.0,6.9,17.0,103,69.0,-4.0,2026,3,1
+https://www.metacritic.com/movie/louis-theroux-inside-the-manosphere/,Louis Theroux: Inside the Manosphere,2026-03-11,Documentary,documentary,TV-MA,Adrian Choa,1 h 29 m,71,7.0,6.0,23.0,89,60.0,11.0,2026,3,1
+https://www.metacritic.com/movie/pompei-below-the-clouds/,Pompei: Below the Clouds,2026-03-06,Documentary,documentary,,Gianfranco Rosi,1 h 55 m,87,15.0,6.5,10.0,115,65.0,22.0,2026,3,1
+https://www.metacritic.com/movie/ghost-elephants/,Ghost Elephants,2026-02-27,Documentary,documentary,TV-14,Werner Herzog,1 h 38 m,79,6.0,6.4,8.0,98,64.0,15.0,2026,2,1
+https://www.metacritic.com/movie/epic-elvis-presley-in-concert/,EPiC: Elvis Presley in Concert,2026-02-20,Documentary|Biography|Music,documentary,PG-13,Baz Luhrmann,1 h 40 m,86,27.0,8.5,45.0,100,85.0,1.0,2026,2,1
+https://www.metacritic.com/movie/paul-mccartney-man-on-the-run/,Paul McCartney: Man on the Run,2026-02-19,Documentary|Biography|Music,documentary,R,Morgan Neville,1 h 55 m,78,17.0,8.5,11.0,115,85.0,-7.0,2026,2,1
+https://www.metacritic.com/movie/queen-of-chess/,Queen of Chess,2026-02-06,Documentary|Biography,documentary,TV-PG,Rory Kennedy,1 h 33 m,75,5.0,6.9,16.0,93,69.0,6.0,2026,2,1
+https://www.metacritic.com/movie/melania/,Melania,2026-01-30,Documentary|Biography,documentary,PG,Brett Ratner,1 h 44 m,5,18.0,1.6,478.0,104,16.0,-11.0,2026,1,1
+https://www.metacritic.com/movie/mr-nobody-against-putin/,Mr. Nobody Against Putin,2026-01-21,Documentary,documentary,,David Borenstein|Pavel Ilyich Talankin,1 h 30 m,80,13.0,6.2,35.0,90,62.0,18.0,2026,1,1
+https://www.metacritic.com/movie/seeds-2025/,Seeds,2026-01-16,Documentary,documentary,,Brittany Shyne,2 h 3 m,90,14.0,4.2,6.0,123,42.0,48.0,2026,1,1
+https://www.metacritic.com/movie/im-chevy-chase-and-youre-not/,I'm Chevy Chase and You're Not,2026-01-01,Documentary|Biography,documentary,TV-14,Marina Zenovich,1 h 37 m,64,6.0,5.9,11.0,97,59.0,5.0,2026,1,1
+https://www.metacritic.com/movie/breakdown-1975/,Breakdown: 1975,2025-12-19,Documentary,documentary,TV-MA,Morgan Neville,1 h 32 m,49,6.0,6.5,10.0,92,65.0,-16.0,2025,12,4
+https://www.metacritic.com/movie/cover-up/,Cover-Up,2025-12-05,Documentary,documentary,R,Mark Obenhaus|Laura Poitras,1 h 57 m,86,19.0,7.0,24.0,117,70.0,16.0,2025,12,4
+https://www.metacritic.com/movie/the-tale-of-silyan/,The Tale of Silyan,2025-11-28,Documentary,documentary,PG,Tamara Kotevska,1 h 20 m,84,11.0,6.5,4.0,80,65.0,19.0,2025,11,4
+https://www.metacritic.com/movie/blknws-terms-conditions/,BLKNWS: Terms & Conditions,2025-11-28,Documentary|Fantasy|Sci-Fi,documentary|sci-fi,R,Kahlil Joseph,1 h 53 m,92,9.0,5.3,7.0,113,53.0,39.0,2025,11,4
+https://www.metacritic.com/movie/cutting-through-rocks/,Cutting Through Rocks,2025-11-21,Documentary|Biography|Drama|Family,documentary,,Mohammad Reza Eyni|Sara Khaki,1 h 35 m,80,8.0,7.5,4.0,95,75.0,5.0,2025,11,4
+https://www.metacritic.com/movie/zodiac-killer-project/,Zodiac Killer Project,2025-11-21,Documentary|Crime|Mystery,documentary,,Charlie Shackleton,1 h 31 m,72,21.0,7.5,6.0,91,75.0,-3.0,2025,11,4
+https://www.metacritic.com/movie/the-age-of-disclosure/,The Age of Disclosure,2025-11-21,Documentary,documentary,,Dan Farah,1 h 49 m,45,5.0,6.5,19.0,109,65.0,-20.0,2025,11,4
+https://www.metacritic.com/movie/selena-y-los-dinos/,Selena y Los Dinos,2025-11-17,Documentary|Biography|Family|Music,documentary,PG,Isabel Castro,1 h 45 m,65,5.0,8.0,4.0,105,80.0,-15.0,2025,11,4
+https://www.metacritic.com/movie/come-see-me-in-the-good-light/,Come See Me in the Good Light,2025-11-14,Documentary|Biography|Family|Romance,documentary,TV-MA,Ryan White,1 h 44 m,81,12.0,6.7,15.0,104,67.0,14.0,2025,11,4
+https://www.metacritic.com/movie/being-eddie/,Being Eddie,2025-11-12,Documentary|Biography,documentary,R,Angus Wall,1 h 42 m,62,7.0,5.8,13.0,102,58.0,4.0,2025,11,4
+https://www.metacritic.com/movie/put-your-soul-on-your-hand-and-walk/,Put Your Soul on Your Hand and Walk,2025-11-05,Documentary|Drama|War,documentary,,Sepideh Farsi,1 h 53 m,83,13.0,6.8,8.0,113,68.0,15.0,2025,11,4
+https://www.metacritic.com/movie/mistress-dispeller/,Mistress Dispeller,2025-10-22,Documentary|Family,documentary,,Elizabeth Lo,1 h 34 m,81,5.0,8.6,5.0,94,86.0,-5.0,2025,10,4
+https://www.metacritic.com/movie/stiller-meara-nothing-is-lost/,Stiller & Meara: Nothing Is Lost,2025-10-17,Documentary|Biography,documentary,,Ben Stiller,1 h 37 m,75,13.0,6.8,12.0,97,68.0,7.0,2025,10,4
+https://www.metacritic.com/movie/the-perfect-neighbor/,The Perfect Neighbor,2025-10-10,Documentary|Crime|Drama|Thriller,documentary,R,Geeta Gandbhir,1 h 36 m,83,21.0,7.0,70.0,96,70.0,13.0,2025,10,4
+https://www.metacritic.com/movie/john-candy-i-like-me/,John Candy: I Like Me,2025-10-10,Documentary|Biography|Comedy,documentary,PG-13,Colin Hanks,1 h 53 m,69,14.0,7.3,20.0,113,73.0,-4.0,2025,10,4
+https://www.metacritic.com/movie/orwell-2-2-5/,Orwell: 2 + 2 = 5,2025-10-10,Documentary|Biography|History,documentary,R,Raoul Peck,1 h 59 m,69,20.0,6.2,9.0,119,62.0,7.0,2025,10,4
+https://www.metacritic.com/movie/the-librarians/,The Librarians,2025-10-03,Documentary|Crime|Drama|History,documentary,,Kim A. Snyder,1 h 27 m,83,9.0,4.8,5.0,87,48.0,35.0,2025,10,4
+https://www.metacritic.com/movie/the-alabama-solution/,The Alabama Solution,2025-10-03,Documentary,documentary,TV-MA,Andrew Jarecki|Charlotte Kaufman,1 h 57 m,90,9.0,7.9,29.0,117,79.0,11.0,2025,10,4
+https://www.metacritic.com/movie/are-we-good/,Are We Good?,2025-10-03,Documentary|Biography|Comedy,documentary,,Steven Feinartz,1 h 37 m,69,7.0,7.8,4.0,97,78.0,-9.0,2025,10,4
+https://www.metacritic.com/movie/predators-2025/,Predators,2025-09-19,Documentary|Crime|Thriller,documentary,TV-MA,David Osit,1 h 36 m,83,19.0,6.7,33.0,96,67.0,16.0,2025,9,3
+https://www.metacritic.com/movie/megadoc/,Megadoc,2025-09-19,Documentary,documentary,,Mike Figgis,1 h 47 m,73,20.0,6.5,10.0,107,65.0,8.0,2025,9,3
+https://www.metacritic.com/movie/riefenstahl/,Riefenstahl,2025-09-05,Documentary|Biography|History|War,documentary,,Andres Veiel,1 h 55 m,82,17.0,6.9,11.0,115,69.0,13.0,2025,9,3
+https://www.metacritic.com/movie/devo/,Devo,2025-08-19,Documentary|Music,documentary,,Chris Smith,1 h 30 m,80,14.0,7.4,9.0,90,74.0,6.0,2025,8,3
+https://www.metacritic.com/movie/my-undesirable-friends-part-i---last-air-in-moscow/,My Undesirable Friends: Part I - Last Air in Moscow,2025-08-15,Documentary,documentary,,Julia Loktev,5 h 24 m,94,15.0,7.3,19.0,324,73.0,21.0,2025,8,3
+https://www.metacritic.com/movie/all-of-a-sudden/,All of a Sudden,2026-11-25,Drama,drama,PG-13,Ryûsuke Hamaguchi,3 h 16 m,88,26.0,8.3,4.0,196,83.0,5.0,2026,11,4
+https://www.metacritic.com/movie/hershey/,Hershey,2026-11-25,Biography|Drama|History|Romance,drama,PG,Mark Waters,2 h 8 m,35,8.0,4.4,9.0,128,44.0,-9.0,2026,11,4
+https://www.metacritic.com/movie/minotaur/,Minotaur,2026-11-20,Crime|Drama|Thriller,drama,,Andrey Zvyagintsev,2 h 15 m,91,24.0,6.9,8.0,135,69.0,22.0,2026,11,4
+https://www.metacritic.com/movie/josephine/,Josephine,2026-11-20,Crime|Drama|Thriller,drama,R,Beth de Araújo,1 h 54 m,86,30.0,7.4,7.0,114,74.0,12.0,2026,11,4
+https://www.metacritic.com/movie/elsinore/,Elsinore,2026-11-20,Biography|Drama,drama,R,Simon Stone,1 h 51 m,74,35.0,8.0,4.0,111,80.0,-6.0,2026,11,4
+https://www.metacritic.com/movie/heartland-2026/,Heartland,2026-11-13,Drama|Mystery|Thriller,drama,R,Shana Feste,1 h 52 m,53,12.0,4.9,22.0,112,49.0,4.0,2026,11,4
+https://www.metacritic.com/movie/being-heumann/,Being Heumann,2026-11-06,Biography|Drama|History,drama,R,Sian Heder,2 h 7 m,64,32.0,4.4,12.0,127,44.0,20.0,2026,11,4
+https://www.metacritic.com/movie/everytime/,Everytime,2026-11-06,Drama,drama,,Sandra Wollner,2 h 1 m,92,12.0,5.6,9.0,121,56.0,36.0,2026,11,4
+https://www.metacritic.com/movie/de-gaulle-part-i-resistance/,De Gaulle Part I: Resistance,2026-11-06,Biography|Drama|History|War,drama,,Antonin Baudry,2 h 40 m,73,4.0,7.7,6.0,160,77.0,-4.0,2026,11,4
+https://www.metacritic.com/movie/the-liberation/,The Liberation,2026-11-06,Drama|Mystery|Thriller,drama,R,Guy Nattiv,2 h 4 m,70,8.0,3.2,5.0,124,32.0,38.0,2026,11,4
+https://www.metacritic.com/movie/jimmy/,Jimmy,2026-11-06,Biography|Drama|War,drama,PG-13,Aaron Burns,2 h,43,12.0,8.0,5.0,120,80.0,-37.0,2026,11,4
+https://www.metacritic.com/movie/the-mosquito-bowl/,The Mosquito Bowl,2026-10-30,Drama|History|Sport|War,drama,R,Peter Berg,2 h 7 m,43,20.0,5.8,24.0,127,58.0,-15.0,2026,10,4
+https://www.metacritic.com/movie/gentle-monster/,Gentle Monster,2026-10-30,Drama|Thriller,drama,R,Marie Kreutzer,1 h 54 m,70,27.0,5.4,14.0,114,54.0,16.0,2026,10,4
+https://www.metacritic.com/movie/queen-at-sea/,Queen at Sea,2026-10-30,Drama|Thriller,drama,,Lance Hammer,2 h 1 m,86,11.0,7.0,5.0,121,70.0,16.0,2026,10,4
+https://www.metacritic.com/movie/on-the-road-2026/,On the Road,2026-10-28,Drama|Romance|Thriller,drama,,David Pablos,1 h 33 m,81,4.0,7.8,6.0,93,78.0,3.0,2026,10,4
+https://www.metacritic.com/movie/a-talent-for-murder/,A Talent for Murder,2026-10-23,Biography|Crime|Drama|Thriller,drama,R,Anton Corbijn,1 h 46 m,67,28.0,5.5,13.0,106,55.0,12.0,2026,10,4
+https://www.metacritic.com/movie/klara-and-the-sun/,Klara and the Sun,2026-10-23,Drama|Sci-Fi,drama|sci-fi,PG-13,Taika Waititi,1 h 56 m,31,28.0,4.9,29.0,116,49.0,-18.0,2026,10,4
+https://www.metacritic.com/movie/the-only-living-pickpocket-in-new-york/,The Only Living Pickpocket in New York,2026-10-23,Crime|Drama|Thriller,drama,R,Noah Segan,1 h 28 m,82,33.0,8.0,27.0,88,80.0,2.0,2026,10,4
+https://www.metacritic.com/movie/possible-love/,Possible Love,2026-10-23,Drama|Romance,drama,R,Lee Chang-dong,2 h 44 m,95,33.0,6.7,63.0,164,67.0,28.0,2026,10,4
+https://www.metacritic.com/movie/sense-and-sensibility-2026/,Sense and Sensibility,2026-10-16,Drama|Romance,drama,PG,Georgia Oakley,2 h 11 m,71,41.0,7.0,37.0,131,70.0,1.0,2026,10,4
+https://www.metacritic.com/movie/la-bola-negra/,La Bola Negra,2026-10-16,Drama|History|Romance|War,drama,R,Javier Ambrossi|Javier Calvo,2 h 35 m,77,41.0,7.7,64.0,155,77.0,0.0,2026,10,4
+https://www.metacritic.com/movie/case-137/,Case 137,2026-10-16,Crime|Drama,drama,,Dominik Moll,1 h 55 m,71,11.0,7.3,4.0,115,73.0,-2.0,2026,10,4
+https://www.metacritic.com/movie/whalefall/,Whalefall,2026-10-16,Adventure|Drama|Thriller,drama,PG-13,Brian Duffield,1 h 45 m,59,38.0,6.7,52.0,105,67.0,-8.0,2026,10,4
+https://www.metacritic.com/movie/california-schemin/,California Schemin',2026-10-09,Biography|Drama|History|Music,drama,R,James McAvoy,1 h 41 m,65,18.0,7.3,4.0,101,73.0,-8.0,2026,10,4
+https://www.metacritic.com/movie/the-social-reckoning/,The Social Reckoning,2026-10-09,Biography|Drama|Thriller,drama,R,Aaron Sorkin,1 h 52 m,51,58.0,5.9,61.0,112,59.0,-8.0,2026,10,4
+https://www.metacritic.com/movie/tenzing/,Tenzing,2026-10-09,Adventure|Biography|Drama|History|Thriller,drama,PG,Jennifer Peedom,2 h 8 m,67,18.0,6.8,28.0,128,68.0,-1.0,2026,10,4
+https://www.metacritic.com/movie/fjord/,Fjord,2026-10-09,Drama|Thriller,drama,R,Cristian Mungiu,2 h 26 m,78,45.0,7.8,24.0,146,78.0,0.0,2026,10,4
+https://www.metacritic.com/movie/love-of-your-life/,Love of Your Life,2026-10-07,Drama|Romance,drama,R,Rachel Morrison,1 h 46 m,62,14.0,5.7,24.0,106,57.0,5.0,2026,10,4
+https://www.metacritic.com/movie/verity/,Verity,2026-10-02,Crime|Drama|Mystery|Thriller,drama,R,Michael Showalter,1 h 57 m,44,35.0,4.7,92.0,117,47.0,-3.0,2026,10,4
+https://www.metacritic.com/movie/if-i-go-will-they-miss-me/,If I Go Will They Miss Me,2026-09-11,Drama,drama,,Walter Thompson-Hernandez,1 h 35 m,86,12.0,5.5,10.0,95,55.0,31.0,2026,9,3
+https://www.metacritic.com/movie/chronovisor/,Chronovisor,2026-09-04,Drama|Fantasy|History|Horror|Mystery|Sci-Fi|Thriller,drama|horror|sci-fi,,Jack Auen|Kevin Walker,1 h 40 m,88,13.0,5.4,9.0,100,54.0,34.0,2026,9,3
+https://www.metacritic.com/movie/dear-you/,Dear You,2026-09-04,Drama|Family,drama,PG-13,Hongchun Lan,1 h 58 m,70,5.0,7.4,8.0,118,74.0,-4.0,2026,9,3
+https://www.metacritic.com/movie/fall-2-deadpoint/,Fall 2: Deadpoint,2026-09-02,Adventure|Drama|Thriller,drama,PG-13,Michael Spierig|Peter Spierig,1 h 38 m,54,12.0,4.5,30.0,98,45.0,9.0,2026,9,3
+https://www.metacritic.com/movie/the-whisper-man/,The Whisper Man,2026-08-28,Crime|Drama|Thriller,drama,R,James Ashcroft,1 h 51 m,52,19.0,5.0,82.0,111,50.0,2.0,2026,8,3
+https://www.metacritic.com/movie/the-sun-never-sets/,The Sun Never Sets,2026-08-28,Drama|Romance,drama,R,Joe Swanberg,1 h 42 m,68,19.0,6.2,9.0,102,62.0,6.0,2026,8,3
+https://www.metacritic.com/movie/it-ends/,It Ends,2026-08-21,Drama|Fantasy|Horror|Sci-Fi|Thriller,drama|horror|sci-fi,R,Alex Ullom,1 h 29 m,75,26.0,6.0,57.0,89,60.0,15.0,2026,8,3
+https://www.metacritic.com/movie/union-county/,Union County,2026-08-14,Drama,drama,,Adam Meeks,1 h 37 m,77,18.0,7.7,6.0,97,77.0,0.0,2026,8,3
+https://www.metacritic.com/movie/the-rivals-of-amziah-king/,The Rivals of Amziah King,2026-08-14,Crime|Drama|Thriller,drama,R,Andrew Patterson,2 h 10 m,74,22.0,6.9,25.0,130,69.0,5.0,2026,8,3
+https://www.metacritic.com/movie/the-brink-of-war/,The Brink of War,2026-08-14,Drama|History|Thriller|War,drama,PG,Michael Russell Gunn,1 h 57 m,51,11.0,5.1,7.0,117,51.0,0.0,2026,8,3
+https://www.metacritic.com/movie/dont-say-good-luck/,Don't Say Good Luck,2026-08-14,Drama|Musical,drama,PG-13,Julia Hart,1 h 35 m,73,11.0,7.2,20.0,95,72.0,1.0,2026,8,3
+https://www.metacritic.com/movie/the-samurai-and-the-prisoner/,The Samurai and the Prisoner,2026-07-31,Drama|History|Mystery|Thriller|War,drama,,Kiyoshi Kurosawa,2 h 27 m,84,22.0,7.0,7.0,147,70.0,14.0,2026,7,3
+https://www.metacritic.com/movie/hadestown-the-musical/,Hadestown: The Musical,2026-07-24,Drama|Music|Musical,drama,,Brett Sullivan|Rachel Chavkin,2 h 21 m,82,8.0,8.9,17.0,141,89.0,-7.0,2026,7,3
+https://www.metacritic.com/movie/sheep-in-the-box/,Sheep in the Box,2026-07-24,Drama|Fantasy|Sci-Fi,drama|sci-fi,PG,Hirokazu Koreeda,2 h 6 m,53,24.0,5.8,6.0,126,58.0,-5.0,2026,7,3
+https://www.metacritic.com/movie/her-private-hell/,Her Private Hell,2026-07-24,Crime|Drama|Horror|Sci-Fi|Thriller,drama|horror|sci-fi,R,Nicolas Winding Refn,1 h 49 m,44,31.0,3.3,23.0,109,33.0,11.0,2026,7,3
+https://www.metacritic.com/movie/heartstopper-forever/,Heartstopper Forever,2026-07-17,Drama|Romance,drama,TV-MA,Wash Westmoreland,1 h 54 m,68,11.0,5.3,44.0,114,53.0,15.0,2026,7,3
+https://www.metacritic.com/movie/camp-2026/,Camp,2026-06-26,Drama|Horror,drama|horror,,Avalon Fast,1 h 51 m,84,6.0,6.8,5.0,111,68.0,16.0,2026,6,2
+https://www.metacritic.com/movie/romeria/,Romería,2026-06-26,Biography|Drama|Romance,drama,,Carla Simón,1 h 54 m,77,19.0,7.8,10.0,114,78.0,-1.0,2026,6,2
+https://www.metacritic.com/movie/couture/,Couture,2026-06-26,Drama,drama,R,Alice Winocour,1 h 46 m,53,17.0,5.8,4.0,106,58.0,-5.0,2026,6,2
+https://www.metacritic.com/movie/bouchra/,Bouchra,2026-06-26,Animation|Drama,drama,,Orian Barki|Meriem Bennani,1 h 23 m,65,8.0,5.5,4.0,83,55.0,10.0,2026,6,2
+https://www.metacritic.com/movie/in-the-hand-of-dante/,In the Hand of Dante,2026-06-24,Crime|Drama|Mystery|Thriller,drama,R,Julian Schnabel,2 h 30 m,32,11.0,5.7,13.0,150,57.0,-25.0,2026,6,2
+https://www.metacritic.com/movie/girls-like-girls/,Girls Like Girls,2026-06-19,Drama|Romance,drama,R,Hayley Kiyoko,1 h 35 m,70,17.0,5.7,28.0,95,57.0,13.0,2026,6,2
+https://www.metacritic.com/movie/rose-of-nevada/,Rose of Nevada,2026-06-19,Drama|Fantasy|Horror|Mystery|Sci-Fi,drama|horror|sci-fi,,Mark Jenkin,1 h 54 m,84,29.0,7.4,19.0,114,74.0,10.0,2026,6,2
+https://www.metacritic.com/movie/carolina-caroline/,Carolina Caroline,2026-06-05,Crime|Drama|Romance|Thriller,drama,,Adam Rehmeier,1 h 45 m,75,15.0,7.8,28.0,105,78.0,-3.0,2026,6,2
+https://www.metacritic.com/movie/pressure/,Pressure,2026-05-29,Drama|History|Thriller|War,drama,PG-13,Anthony Maras,1 h 40 m,69,36.0,6.9,81.0,100,69.0,0.0,2026,5,2
+https://www.metacritic.com/movie/miss-you-love-you/,"Miss You, Love You",2026-05-29,Drama,drama,TV-MA,Jim Rash,1 h 37 m,62,8.0,5.3,9.0,97,53.0,9.0,2026,5,2
+https://www.metacritic.com/movie/propeller-one-way-night-coach/,Propeller One-Way Night Coach,2026-05-29,Adventure|Drama|Family,drama,TV-PG,John Travolta,1 h 1 m,49,15.0,4.1,10.0,61,41.0,8.0,2026,5,2
+https://www.metacritic.com/movie/tuner/,Tuner,2026-05-22,Crime|Drama|Music|Thriller,drama,R,Daniel Roher,1 h 49 m,75,29.0,7.3,75.0,109,73.0,2.0,2026,5,2
+https://www.metacritic.com/movie/saccharine/,Saccharine,2026-05-22,Drama|Horror|Sci-Fi,drama|horror|sci-fi,R,Natalie Erika James,1 h 52 m,62,12.0,6.5,10.0,112,65.0,-3.0,2026,5,2
+https://www.metacritic.com/movie/is-god-is/,Is God Is,2026-05-15,Drama|Mystery|Thriller|Western,drama,R,Aleshea Harris,1 h 39 m,83,22.0,6.5,54.0,99,65.0,18.0,2026,5,2
+https://www.metacritic.com/movie/the-wizard-of-the-kremlin/,The Wizard of the Kremlin,2026-05-15,Biography|Crime|Drama|History|Thriller,drama,R,Olivier Assayas,2 h 32 m,56,34.0,5.6,17.0,152,56.0,0.0,2026,5,2
+https://www.metacritic.com/movie/blue-film/,Blue Film,2026-05-08,Drama|Thriller,drama,,Elliot Tuttle,1 h 22 m,83,12.0,5.6,15.0,82,56.0,27.0,2026,5,2
+https://www.metacritic.com/movie/silent-friend/,Silent Friend,2026-05-08,Biography|Drama|History,drama,,Ildikó Enyedi,2 h 27 m,90,17.0,5.5,23.0,147,55.0,35.0,2026,5,2
+https://www.metacritic.com/movie/ricky-2025/,Ricky,2026-04-24,Drama,drama,,Rashad Frett,1 h 49 m,79,10.0,7.8,4.0,109,78.0,1.0,2026,4,2
+https://www.metacritic.com/movie/michael-2026/,Michael,2026-04-24,Biography|Drama|History|Music,drama,PG-13,Antoine Fuqua,2 h 7 m,39,51.0,7.8,723.0,127,78.0,-39.0,2026,4,2
+https://www.metacritic.com/movie/two-seasons-two-strangers/,"Two Seasons, Two Strangers",2026-04-24,Drama,drama,,Shô Miyake,1 h 29 m,93,5.0,8.0,4.0,89,80.0,13.0,2026,4,2
+https://www.metacritic.com/movie/i-swear/,I Swear,2026-04-24,Biography|Drama,drama,R,Kirk Jones,2 h,70,28.0,8.3,42.0,120,83.0,-13.0,2026,4,2
+https://www.metacritic.com/movie/mother-mary/,Mother Mary,2026-04-17,Drama|Music|Thriller,drama,R,David Lowery,1 h 51 m,58,37.0,4.6,57.0,111,46.0,12.0,2026,4,2
+https://www.metacritic.com/movie/clayface/,Clayface,2026-10-23,Horror|Sci-Fi|Thriller,horror|sci-fi,R,James Watkins,1 h 48 m,58,46.0,7.4,295.0,108,74.0,-16.0,2026,10,4
+https://www.metacritic.com/movie/the-cycle/,The Cycle,2026-10-23,Crime|Horror|Thriller,horror,,Jordan Downey,1 h 51 m,59,6.0,6.2,18.0,111,62.0,-3.0,2026,10,4
+https://www.metacritic.com/movie/crawlers/,Crawlers,2026-10-16,Horror|Thriller,horror,R,Ángel Gómez Hernández,1 h 26 m,60,4.0,4.4,5.0,86,44.0,16.0,2026,10,4
+https://www.metacritic.com/movie/other-mommy/,Other Mommy,2026-10-09,Horror|Thriller,horror,R,Rob Savage,1 h 33 m,39,16.0,5.1,110.0,93,51.0,-12.0,2026,10,4
+https://www.metacritic.com/movie/vhsmixtape/,V/H/S/Mixtape,2026-10-09,Horror,horror,TV-MA,Ernest R. Dickerson|Flying Lotus|Tobias Forge|David Moreau,1 h 38 m,41,7.0,2.2,12.0,98,22.0,19.0,2026,10,4
+https://www.metacritic.com/movie/never-after-dark/,Never After Dark,2026-09-25,Fantasy|Horror|Thriller,horror,,Dave Boyle,1 h 45 m,71,7.0,6.9,14.0,105,69.0,2.0,2026,9,3
+https://www.metacritic.com/movie/victorian-psycho/,Victorian Psycho,2026-09-25,Horror|Thriller,horror,R,Zachary Wigon,1 h 42 m,54,23.0,6.6,7.0,102,66.0,-12.0,2026,9,3
+https://www.metacritic.com/movie/resident-evil-2026/,Resident Evil,2026-09-18,Horror,horror,R,Zach Cregger,1 h 30 m,79,51.0,7.2,1072.0,90,72.0,7.0,2026,9,3
+https://www.metacritic.com/movie/insidious-out-of-the-further/,Insidious: Out of the Further,2026-08-21,Horror|Mystery|Thriller,horror,PG-13,Jacob Chase,1 h 46 m,47,26.0,5.4,82.0,106,54.0,-7.0,2026,8,3
+https://www.metacritic.com/movie/soulm8te/,SOULM8TE,2026-08-01,Horror|Sci-Fi|Thriller,horror|sci-fi,R,Kate Dolan,1 h 39 m,40,4.0,5.1,27.0,99,51.0,-11.0,2026,8,3
+https://www.metacritic.com/movie/the-devils-mouth/,The Devil's Mouth,2026-07-29,Horror|Thriller,horror,PG-13,Jeff Wadlow,1 h 45 m,46,8.0,3.2,23.0,105,32.0,14.0,2026,7,3
+https://www.metacritic.com/movie/pinocchio-unstrung/,Pinocchio: Unstrung,2026-07-24,Fantasy|Horror|Thriller,horror,R,Rhys Frake-Waterfield,1 h 22 m,50,4.0,6.1,15.0,82,61.0,-11.0,2026,7,3
+https://www.metacritic.com/movie/evil-dead-burn/,Evil Dead Burn,2026-07-10,Horror,horror,R,Sébastien Vanicek,1 h 50 m,54,36.0,5.6,198.0,110,56.0,-2.0,2026,7,3
+https://www.metacritic.com/movie/leviticus/,Leviticus,2026-06-19,Horror|Romance|Sci-Fi|Thriller,horror|sci-fi,R,Adrian Chiarella,1 h 26 m,83,30.0,6.9,100.0,86,69.0,14.0,2026,6,2
+https://www.metacritic.com/movie/backrooms/,Backrooms,2026-05-29,Horror|Sci-Fi|Thriller,horror|sci-fi,R,Kane Parsons,1 h 50 m,76,47.0,7.1,950.0,110,71.0,5.0,2026,5,2
+https://www.metacritic.com/movie/i-am-frankelda/,I Am Frankelda,2026-05-27,Animation|Family|Fantasy|Horror|Musical,horror,PG,Arturo Ambriz|Roy Ambriz,1 h 54 m,74,11.0,6.3,6.0,114,63.0,11.0,2026,5,2
+https://www.metacritic.com/movie/passenger/,Passenger,2026-05-22,Horror|Thriller,horror,R,André Øvredal,1 h 34 m,52,14.0,5.4,60.0,94,54.0,-2.0,2026,5,2
+https://www.metacritic.com/movie/obsession-2025/,Obsession,2026-05-15,Fantasy|Horror|Thriller,horror,R,Curry Barker,1 h 48 m,77,38.0,7.9,1120.0,108,79.0,-2.0,2026,5,2
+https://www.metacritic.com/movie/affection/,Affection,2026-05-08,Horror|Sci-Fi|Thriller,horror|sci-fi,,BT Meza,1 h 30 m,73,5.0,6.7,6.0,90,67.0,6.0,2026,5,2
+https://www.metacritic.com/movie/hokum/,Hokum,2026-05-01,Horror|Thriller,horror,R,Damian Mc Carthy,1 h 51 m,76,32.0,6.6,185.0,111,66.0,10.0,2026,5,2
+https://www.metacritic.com/movie/lee-cronins-the-mummy/,Lee Cronin's The Mummy,2026-04-17,Horror,horror,R,Lee Cronin,2 h 14 m,47,36.0,5.5,153.0,134,55.0,-8.0,2026,4,2
+https://www.metacritic.com/movie/faces-of-death/,Faces of Death,2026-04-10,Horror,horror,R,Daniel Goldhaber,1 h 38 m,62,23.0,5.7,26.0,98,57.0,5.0,2026,4,2
+https://www.metacritic.com/movie/thrash/,Thrash,2026-04-10,Horror|Thriller,horror,R,Tommy Wirkola,1 h 26 m,48,14.0,4.6,47.0,86,46.0,2.0,2026,4,2
+https://www.metacritic.com/movie/alpha-2025/,Alpha,2026-03-27,Drama|Horror,horror,R,Julia Ducournau,2 h 8 m,56,25.0,5.4,10.0,128,54.0,2.0,2026,3,1
+https://www.metacritic.com/movie/undertone/,undertone,2026-03-13,Horror|Sci-Fi|Thriller,horror|sci-fi,R,Ian Tuason,1 h 33 m,64,32.0,5.9,105.0,93,59.0,5.0,2026,3,1
+https://www.metacritic.com/movie/dolly/,Dolly,2026-03-06,Horror,horror,R,Rod Blackhurst,1 h 22 m,46,7.0,4.6,14.0,82,46.0,0.0,2026,3,1
+https://www.metacritic.com/movie/the-bride-2026/,The Bride!,2026-03-06,Drama|Horror|Romance|Sci-Fi,horror|sci-fi,R,Maggie Gyllenhaal,2 h 6 m,55,55.0,4.9,172.0,126,49.0,6.0,2026,3,1
+https://www.metacritic.com/movie/heel/,Heel,2026-03-06,Crime|Drama|Horror|Mystery|Thriller,horror,,Jan Komasa,1 h 50 m,63,18.0,7.2,17.0,110,72.0,-9.0,2026,3,1
+https://www.metacritic.com/movie/scream-7/,Scream 7,2026-02-27,Horror|Mystery|Thriller,horror,R,Kevin Williamson,1 h 54 m,35,43.0,4.8,290.0,114,48.0,-13.0,2026,2,1
+https://www.metacritic.com/movie/the-dreadful/,The Dreadful,2026-02-20,Horror|Thriller,horror,R,Natasha Kermani,1 h 34 m,33,7.0,2.8,10.0,94,28.0,5.0,2026,2,1
+https://www.metacritic.com/movie/psycho-killer/,Psycho Killer,2026-02-20,Crime|Drama|Horror|Thriller,horror,R,Gavin Polone,1 h 31 m,26,8.0,3.4,20.0,91,34.0,-8.0,2026,2,1
+https://www.metacritic.com/movie/this-is-not-a-test/,This Is Not a Test,2026-02-20,Horror|Thriller,horror,R,Adam MacDonald,1 h 42 m,36,5.0,3.0,6.0,102,30.0,6.0,2026,2,1
+https://www.metacritic.com/movie/the-strangers-chapter-3/,The Strangers: Chapter 3,2026-02-06,Horror,horror,R,Renny Harlin,1 h 31 m,19,11.0,2.8,42.0,91,28.0,-9.0,2026,2,1
+https://www.metacritic.com/movie/whistle/,Whistle,2026-02-06,Horror,horror,R,Corin Hardy,1 h 37 m,55,9.0,4.9,45.0,97,49.0,6.0,2026,2,1
+https://www.metacritic.com/movie/dracula-2026/,Dracula,2026-02-06,Fantasy|Horror|Romance,horror,R,Luc Besson,2 h 9 m,44,21.0,6.0,71.0,129,60.0,-16.0,2026,2,1
+https://www.metacritic.com/movie/iron-lung/,Iron Lung,2026-01-30,Horror|Sci-Fi,horror|sci-fi,R,Mark Fischbach,2 h 7 m,55,10.0,7.4,340.0,127,74.0,-19.0,2026,1,1
+https://www.metacritic.com/movie/send-help/,Send Help,2026-01-30,Adventure|Horror|Thriller,horror,R,Sam Raimi,1 h 53 m,75,40.0,6.1,350.0,113,61.0,14.0,2026,1,1
+https://www.metacritic.com/movie/return-to-silent-hill/,Return to Silent Hill,2026-01-23,Drama|Horror|Mystery,horror,R,Christophe Gans,1 h 46 m,34,14.0,4.3,261.0,106,43.0,-9.0,2026,1,1
+https://www.metacritic.com/movie/mother-of-flies/,Mother of Flies,2026-01-23,Horror|Mystery|Thriller,horror,TV-MA,John Adams|Zelda Adams|Toby Poser,1 h 32 m,70,9.0,5.5,10.0,92,55.0,15.0,2026,1,1
+https://www.metacritic.com/movie/28-years-later-the-bone-temple/,28 Years Later: The Bone Temple,2026-01-16,Horror|Sci-Fi|Thriller,horror|sci-fi,R,Nia DaCosta,1 h 49 m,81,58.0,7.0,374.0,109,70.0,11.0,2026,1,1
+https://www.metacritic.com/movie/night-patrol/,Night Patrol,2026-01-16,Horror|Mystery|Thriller,horror,R,Ryan Prows,1 h 44 m,53,7.0,3.9,8.0,104,39.0,14.0,2026,1,1
+https://www.metacritic.com/movie/obex/,OBEX,2026-01-09,Fantasy|Horror|Sci-Fi,horror|sci-fi,,Albert Birney,1 h 30 m,75,13.0,8.2,6.0,90,82.0,-7.0,2026,1,1
+https://www.metacritic.com/movie/primate/,Primate,2026-01-09,Horror,horror,R,Johannes Roberts,1 h 29 m,58,26.0,5.3,98.0,89,53.0,5.0,2026,1,1
+https://www.metacritic.com/movie/we-bury-the-dead/,We Bury the Dead,2026-01-02,Horror|Thriller,horror,R,Zak Hilditch,1 h 34 m,61,16.0,5.3,63.0,94,53.0,8.0,2026,1,1
+https://www.metacritic.com/movie/influencers/,Influencers,2025-12-12,Horror|Thriller,horror,,Kurtis David Harder,1 h 50 m,75,8.0,5.3,13.0,110,53.0,22.0,2025,12,4
+https://www.metacritic.com/movie/five-nights-at-freddys-2/,Five Nights at Freddy's 2,2025-12-05,Horror|Mystery|Thriller,horror,PG-13,Emma Tammi,1 h 44 m,26,24.0,6.7,563.0,104,67.0,-41.0,2025,12,4
+https://www.metacritic.com/movie/the-carpenters-son/,The Carpenter's Son,2025-11-14,Horror,horror,R,Lotfy Nathan,1 h 34 m,40,18.0,5.9,15.0,94,59.0,-19.0,2025,11,4
+https://www.metacritic.com/movie/keeper/,Keeper,2025-11-14,Horror|Mystery,horror,R,Oz Perkins,1 h 39 m,54,20.0,5.0,45.0,99,50.0,4.0,2025,11,4
+https://www.metacritic.com/movie/hallow-road/,Hallow Road,2025-10-31,Drama|Horror|Thriller,horror,TV-MA,Babak Anvari,1 h 20 m,69,19.0,5.5,18.0,80,55.0,14.0,2025,10,4
+https://www.metacritic.com/movie/dracula-2025/,Dracula,2025-10-29,Comedy|Horror|Musical,horror,,Radu Jude,2 h 50 m,60,9.0,6.1,14.0,170,61.0,-1.0,2025,10,4
+https://www.metacritic.com/movie/stitch-head/,Stitch Head,2025-10-29,Animation|Comedy|Family|Fantasy|Horror,horror,PG,Steve Hudson,1 h 29 m,60,7.0,6.0,5.0,89,60.0,0.0,2025,10,4
+https://www.metacritic.com/movie/queens-of-the-dead/,Queens of the Dead,2025-10-24,Comedy|Horror,horror,TV-MA,Tina Romero,1 h 39 m,67,9.0,7.4,9.0,99,74.0,-7.0,2025,10,4
+https://www.metacritic.com/movie/shelby-oaks/,Shelby Oaks,2025-10-24,Horror|Mystery|Thriller,horror,R,Chris Stuckmann,1 h 39 m,41,21.0,4.6,66.0,99,46.0,-5.0,2025,10,4
+https://www.metacritic.com/movie/the-hand-that-rocks-the-cradle-2025/,The Hand That Rocks the Cradle,2025-10-22,Horror|Thriller,horror,R,Michelle Garza Cervera,1 h 45 m,52,14.0,4.2,23.0,105,42.0,10.0,2025,10,4
+https://www.metacritic.com/movie/black-phone-2/,Black Phone 2,2025-10-17,Horror,horror,R,Scott Derrickson,1 h 54 m,61,37.0,5.8,158.0,114,58.0,3.0,2025,10,4
+https://www.metacritic.com/movie/the-astronaut/,The Astronaut,2025-10-17,Horror|Sci-Fi|Thriller,horror|sci-fi,,Jess Varley,1 h 30 m,40,8.0,4.8,24.0,90,48.0,-8.0,2025,10,4
+https://www.metacritic.com/movie/frankenstein-2025/,Frankenstein,2025-10-17,Drama|Fantasy|Horror|Sci-Fi,horror|sci-fi,R,Guillermo del Toro,2 h 29 m,78,58.0,7.4,612.0,149,74.0,4.0,2025,10,4
+https://www.metacritic.com/movie/vicious/,Vicious,2025-10-10,Horror,horror,R,Bryan Bertino,1 h 38 m,56,7.0,4.6,24.0,98,46.0,10.0,2025,10,4
+https://www.metacritic.com/movie/vhshalloween/,V/H/S/Halloween,2025-10-03,Horror,horror,TV-MA,Bryan M. Ferguson|Casper Kelly|R.H. Norman|Alex Ross Perry,1 h 55 m,67,12.0,6.6,34.0,115,66.0,1.0,2025,10,4
+https://www.metacritic.com/movie/shell/,Shell,2025-10-03,Comedy|Horror|Thriller,horror,R,Max Minghella,1 h 40 m,55,6.0,5.3,6.0,100,53.0,2.0,2025,10,4
+https://www.metacritic.com/movie/good-boy-2025/,Good Boy,2025-10-03,Horror|Thriller,horror,PG-13,Ben Leonberg,1 h 13 m,73,23.0,6.5,130.0,73,65.0,8.0,2025,10,4
+https://www.metacritic.com/movie/bone-lake/,Bone Lake,2025-10-03,Horror|Thriller,horror,R,Mercedes Bryce Morgan,1 h 34 m,63,10.0,5.2,32.0,94,52.0,11.0,2025,10,4
+https://www.metacritic.com/movie/the-strangers-chapter-2/,The Strangers: Chapter 2,2025-09-26,Horror|Mystery,horror,R,Renny Harlin,1 h 36 m,28,12.0,3.7,46.0,96,37.0,-9.0,2025,9,3
+https://www.metacritic.com/movie/him/,Him,2025-09-19,Horror|Sport|Thriller,horror,R,Justin Tipping,1 h 36 m,38,35.0,4.7,78.0,96,47.0,-9.0,2025,9,3
+https://www.metacritic.com/movie/the-long-walk-2025/,The Long Walk,2025-09-12,Horror|Thriller,horror,R,Francis Lawrence,1 h 48 m,71,34.0,6.7,325.0,108,67.0,4.0,2025,9,3
+https://www.metacritic.com/movie/the-conjuring-last-rites/,The Conjuring: Last Rites,2025-09-05,Horror|Mystery|Thriller,horror,R,Michael Chaves,2 h 15 m,54,29.0,5.7,225.0,135,57.0,-3.0,2025,9,3
+https://www.metacritic.com/movie/witchboard-2025/,Witchboard,2025-08-15,Drama|Horror|Mystery,horror,R,Chuck Russell,1 h 55 m,50,6.0,4.5,6.0,115,45.0,5.0,2025,8,3
+https://www.metacritic.com/movie/strange-harvest/,Strange Harvest,2025-08-08,Horror,horror,R,Stuart Ortiz,1 h 34 m,67,8.0,5.9,13.0,94,59.0,8.0,2025,8,3
+https://www.metacritic.com/movie/weapons/,Weapons,2025-08-08,Horror|Mystery,horror,R,Zach Cregger,2 h 8 m,81,48.0,7.3,823.0,128,73.0,8.0,2025,8,3
+https://www.metacritic.com/movie/sketch/,Sketch,2025-08-06,Animation|Adventure|Comedy|Family|Fantasy|Horror,horror,PG,Seth Worley,1 h 32 m,78,13.0,6.3,27.0,92,63.0,15.0,2025,8,3
+https://www.metacritic.com/movie/together-2025/,Together,2025-07-30,Horror|Romance,horror,R,Michael Shanks,1 h 42 m,75,39.0,6.6,176.0,102,66.0,9.0,2025,7,3
+https://www.metacritic.com/movie/the-home/,The Home,2025-07-25,Horror|Mystery|Thriller,horror,R,James DeMonaco,1 h 37 m,39,11.0,4.0,22.0,97,40.0,-1.0,2025,7,3
+https://www.metacritic.com/movie/i-know-what-you-did-last-summer-2025/,I Know What You Did Last Summer,2025-07-18,Horror|Mystery,horror,R,Jennifer Kaytin Robinson,1 h 51 m,42,33.0,4.2,128.0,111,42.0,0.0,2025,7,3
+https://www.metacritic.com/movie/abrahams-boys-a-dracula-story/,Abraham's Boys: A Dracula Story,2025-07-11,Horror,horror,R,Natasha Kermani,1 h 29 m,39,7.0,4.1,7.0,89,41.0,-2.0,2025,7,3
+https://www.metacritic.com/movie/28-years-later/,28 Years Later,2025-06-20,Horror|Sci-Fi|Thriller,horror|sci-fi,R,Danny Boyle,2 h 6 m,77,56.0,6.2,724.0,126,62.0,15.0,2025,6,2
+https://www.metacritic.com/movie/best-wishes-to-all/,Best Wishes to All,2025-06-13,Horror|Mystery,horror,,Yûta Shimotsu,12 m,70,4.0,6.3,4.0,12,63.0,7.0,2025,6,2
+https://www.metacritic.com/movie/the-ritual-2025/,The Ritual,2025-06-06,Drama|Horror|Thriller,horror,,David Midell,1 h 38 m,33,12.0,5.7,10.0,98,57.0,-24.0,2025,6,2
+https://www.metacritic.com/movie/i-dont-understand-you/,I Don't Understand You,2025-06-06,Comedy|Horror,horror,R,David Joseph Craig|Brian Crano,1 h 36 m,57,11.0,5.1,9.0,96,51.0,6.0,2025,6,2
+https://www.metacritic.com/movie/dangerous-animals/,Dangerous Animals,2025-06-06,Horror|Thriller,horror,R,Sean Byrne,1 h 33 m,65,24.0,6.1,67.0,93,61.0,4.0,2025,6,2
+https://www.metacritic.com/movie/bring-her-back/,Bring Her Back,2025-05-30,Horror|Mystery,horror,R,Danny Philippou|Michael Philippou,1 h 44 m,75,40.0,7.0,246.0,104,70.0,5.0,2025,5,2
+https://www.metacritic.com/movie/fear-street-prom-queen/,Fear Street: Prom Queen,2025-05-23,Horror|Mystery|Thriller,horror,R,Matt Palmer,1 h 30 m,41,15.0,4.5,56.0,90,45.0,-4.0,2025,5,2
+https://www.metacritic.com/movie/the-surrender/,The Surrender,2025-05-23,Drama|Horror|Thriller,horror,,Julia Max,1 h 30 m,66,5.0,5.5,4.0,90,55.0,11.0,2025,5,2
+https://www.metacritic.com/movie/sister-midnight/,Sister Midnight,2025-05-16,Comedy|Drama|Horror,horror,,Karan Kandhari,1 h 50 m,75,19.0,5.2,11.0,110,52.0,23.0,2025,5,2
+https://www.metacritic.com/movie/final-destination-bloodlines/,Final Destination: Bloodlines,2025-05-16,Horror|Thriller,horror,R,Zach Lipovsky|Adam B. Stein,1 h 40 m,73,35.0,6.9,359.0,100,69.0,4.0,2025,5,2
+https://www.metacritic.com/movie/the-blue-trail/,The Blue Trail,2026-04-03,Drama|Sci-Fi,sci-fi,,Gabriel Mascaro,1 h 25 m,78,16.0,6.6,5.0,85,66.0,12.0,2026,4,2
+https://www.metacritic.com/movie/in-the-blink-of-an-eye/,In the Blink of an Eye,2026-02-27,Drama|Sci-Fi,sci-fi,PG-13,Andrew Stanton,1 h 34 m,37,16.0,3.6,14.0,94,36.0,1.0,2026,2,1
+https://www.metacritic.com/movie/arco/,Arco,2026-01-23,Animation|Adventure|Fantasy|Sci-Fi,sci-fi,PG,Ugo Bienvenu,1 h 22 m,72,27.0,7.2,47.0,82,72.0,0.0,2026,1,1
+https://www.metacritic.com/movie/resurrection-2025/,Resurrection,2025-12-12,Drama|Sci-Fi,sci-fi,,Bi Gan,2 h 40 m,87,25.0,8.0,34.0,160,80.0,7.0,2025,12,4
+https://www.metacritic.com/movie/bugonia/,Bugonia,2025-10-24,Comedy|Crime|Sci-Fi|Thriller,sci-fi,R,Yorgos Lanthimos,1 h 58 m,72,61.0,7.1,441.0,118,71.0,1.0,2025,10,4
+https://www.metacritic.com/movie/happyend/,Happyend,2025-09-12,Drama|Fantasy|Sci-Fi,sci-fi,,Neo Sora,1 h 53 m,75,10.0,6.8,6.0,113,68.0,7.0,2025,9,3
+https://www.metacritic.com/movie/brick-2025/,Brick,2025-07-10,Drama|Mystery|Sci-Fi|Thriller,sci-fi,TV-MA,Philip Koch,1 h 39 m,53,6.0,4.6,36.0,99,46.0,7.0,2025,7,3
+https://www.metacritic.com/movie/elio/,Elio,2025-06-20,Animation|Adventure|Comedy|Drama|Family|Fantasy|Sci-Fi,sci-fi,PG,Adrian Molina|Madeline Sharafian|Domee Shi,1 h 38 m,66,40.0,5.9,217.0,98,59.0,7.0,2025,6,2
+https://www.metacritic.com/movie/the-life-of-chuck/,The Life of Chuck,2025-06-06,Drama|Fantasy|Sci-Fi,sci-fi,R,Mike Flanagan,1 h 50 m,67,42.0,7.1,153.0,110,71.0,-4.0,2025,6,2
+https://www.metacritic.com/movie/the-shrouds/,The Shrouds,2025-04-18,Drama|Horror|Sci-Fi|Thriller,sci-fi,R,David Cronenberg,1 h 59 m,72,37.0,5.9,40.0,119,59.0,13.0,2025,4,2
+https://www.metacritic.com/movie/the-assessment/,The Assessment,2025-03-21,Drama|Sci-Fi,sci-fi,R,Fleur Fortune,1 h 54 m,62,19.0,6.3,43.0,114,63.0,-1.0,2025,3,1
+https://www.metacritic.com/movie/odessa/,O'Dessa,2025-03-20,Drama|Music|Musical|Romance|Sci-Fi,sci-fi,PG-13,Geremy Jasper,1 h 46 m,41,14.0,5.2,14.0,106,52.0,-11.0,2025,3,1
+https://www.metacritic.com/movie/the-day-the-earth-blew-up-a-looney-tunes-movie/,The Day the Earth Blew Up: A Looney Tunes Movie,2025-03-14,Animation|Adventure|Comedy|Family|Sci-Fi,sci-fi,PG,Peter Browngardt,1 h 31 m,68,19.0,7.6,56.0,91,76.0,-8.0,2025,3,1
+https://www.metacritic.com/movie/mickey-17/,Mickey 17,2025-03-07,Adventure|Comedy|Fantasy|Sci-Fi,sci-fi,R,Bong Joon Ho,2 h 19 m,72,60.0,6.3,608.0,139,63.0,9.0,2025,3,1
+https://www.metacritic.com/movie/timestalker/,Timestalker,2025-02-14,Comedy|Drama|Fantasy|Romance|Sci-Fi,sci-fi,,Alice Lowe,1 h 36 m,72,14.0,6.1,15.0,96,61.0,11.0,2025,2,1
+https://www.metacritic.com/movie/the-gorge/,The Gorge,2025-02-14,Action|Adventure|Horror|Romance|Sci-Fi,sci-fi,PG-13,Scott Derrickson,2 h 7 m,57,30.0,6.4,308.0,127,64.0,-7.0,2025,2,1
+https://www.metacritic.com/movie/captain-america-brave-new-world/,Captain America: Brave New World,2025-02-14,Action|Adventure|Sci-Fi,sci-fi,PG-13,Julius Onah,2 h 15 m,42,56.0,4.7,772.0,135,47.0,-5.0,2025,2,1
+https://www.metacritic.com/movie/dog-man/,Dog Man,2025-01-31,Animation|Action|Adventure|Comedy|Crime|Family|Fantasy|Sci-Fi,sci-fi,PG,Peter Hastings,1 h 29 m,66,22.0,6.9,111.0,89,69.0,-3.0,2025,1,1
+https://www.metacritic.com/movie/companion/,Companion,2025-01-31,Sci-Fi|Thriller,sci-fi,R,Drew Hancock,1 h 37 m,70,40.0,6.8,381.0,97,68.0,2.0,2025,1,1
+https://www.metacritic.com/movie/love-me/,Love Me,2025-01-31,Drama|Romance|Sci-Fi,sci-fi,R,Andrew Zuchero|Sam Zuchero,1 h 32 m,52,26.0,5.4,14.0,92,54.0,-2.0,2025,1,1
+https://www.metacritic.com/movie/star-trek-section-31/,Star Trek: Section 31,2025-01-24,Action|Adventure|Drama|Sci-Fi,sci-fi,PG-13,Olatunde Osunsanmi,1 h 35 m,37,16.0,1.8,148.0,95,18.0,19.0,2025,1,1
+https://www.metacritic.com/movie/wolf-man/,Wolf Man,2025-01-17,Horror|Sci-Fi,sci-fi,R,Leigh Whannell,1 h 43 m,50,49.0,5.2,124.0,103,52.0,-2.0,2025,1,1
+https://www.metacritic.com/movie/wallace-gromit-vengeance-most-fowl/,Wallace & Gromit: Vengeance Most Fowl,2025-01-03,Animation|Adventure|Comedy|Family|Sci-Fi,sci-fi,PG,Merlin Crossingham|Nick Park,1 h 10 m,83,31.0,7.6,153.0,70,76.0,7.0,2025,1,1
+https://www.metacritic.com/movie/2073/,2073,2024-12-27,Documentary|Sci-Fi|Thriller,sci-fi,R,Asif Kapadia,1 h 25 m,52,10.0,4.0,21.0,85,40.0,12.0,2024,12,4
+https://www.metacritic.com/movie/sonic-the-hedgehog-3/,Sonic the Hedgehog 3,2024-12-20,Action|Adventure|Comedy|Family|Fantasy|Sci-Fi,sci-fi,PG,Jeff Fowler,1 h 50 m,56,28.0,8.5,789.0,110,85.0,-29.0,2024,12,4
+https://www.metacritic.com/movie/homestead/,Homestead,2024-12-20,Action|Adventure|Drama|Sci-Fi|Thriller,sci-fi,PG-13,Ben Smallbone,1 h 50 m,44,5.0,4.8,13.0,110,48.0,-4.0,2024,12,4
+https://www.metacritic.com/movie/kraven-the-hunter/,Kraven the Hunter,2024-12-13,Action|Adventure|Sci-Fi|Thriller,sci-fi,R,J.C. Chandor,2 h 7 m,35,41.0,4.6,277.0,127,46.0,-11.0,2024,12,4
+https://www.metacritic.com/movie/the-end-2024/,The End,2024-12-06,Drama|Fantasy|Musical|Sci-Fi|Thriller,sci-fi,R,Joshua Oppenheimer,2 h 28 m,65,34.0,6.2,14.0,148,62.0,3.0,2024,12,4
+https://www.metacritic.com/movie/werewolves/,Werewolves,2024-12-06,Action|Horror|Sci-Fi|Thriller,sci-fi,R,Steven C. Miller,1 h 34 m,46,5.0,5.2,24.0,94,52.0,-6.0,2024,12,4
+https://www.metacritic.com/movie/y2k/,Y2K,2024-12-06,Comedy|Horror|Sci-Fi,sci-fi,R,Kyle Mooney,1 h 33 m,49,29.0,3.8,84.0,93,38.0,11.0,2024,12,4
+https://www.metacritic.com/movie/meanwhile-on-earth/,Meanwhile on Earth,2024-11-08,Adventure|Drama|Sci-Fi,sci-fi,R,Jérémy Clapin,1 h 29 m,67,16.0,4.7,6.0,89,47.0,20.0,2024,11,4
+https://www.metacritic.com/movie/elevation/,Elevation,2024-11-08,Action|Mystery|Sci-Fi|Thriller,sci-fi,R,George Nolfi,1 h 30 m,50,9.0,5.1,41.0,90,51.0,-1.0,2024,11,4
+https://www.metacritic.com/movie/time-cut/,Time Cut,2024-10-30,Horror|Mystery|Sci-Fi|Thriller,sci-fi,TV-14,Hannah Macpherson,1 h 30 m,36,9.0,3.9,32.0,90,39.0,-3.0,2024,10,4
+https://www.metacritic.com/movie/venom-the-last-dance/,Venom: The Last Dance,2024-10-25,Action|Fantasy|Horror|Sci-Fi|Thriller,sci-fi,PG-13,Kelly Marcel,1 h 50 m,41,47.0,5.8,463.0,110,58.0,-17.0,2024,10,4
+https://www.metacritic.com/movie/caddo-lake/,Caddo Lake,2024-10-10,Drama|Mystery|Sci-Fi|Thriller,sci-fi,PG-13,Logan George|Celine Held,1 h 39 m,55,7.0,6.8,75.0,99,68.0,-13.0,2024,10,4
+https://www.metacritic.com/movie/hellboy-the-crooked-man/,Hellboy: The Crooked Man,2024-10-08,Action|Adventure|Fantasy|Horror|Mystery|Sci-Fi|Thriller,sci-fi,R,Brian Taylor,1 h 39 m,44,8.0,5.0,65.0,99,50.0,-6.0,2024,10,4
+https://www.metacritic.com/movie/vhsbeyond/,V/H/S/Beyond,2024-10-04,Horror|Sci-Fi|Thriller,sci-fi,,Jay Cheel|Jordan Downey|Christian Long|Justin Long,1 h 54 m,65,8.0,5.9,37.0,114,59.0,6.0,2024,10,4
+https://www.metacritic.com/movie/its-whats-inside/,It's What's Inside,2024-10-04,Comedy|Mystery|Sci-Fi|Thriller,sci-fi,R,Greg Jardin,1 h 43 m,56,22.0,6.5,53.0,103,65.0,-9.0,2024,10,4
+https://www.metacritic.com/movie/things-will-be-different/,Things Will Be Different,2024-10-04,Horror|Sci-Fi|Thriller,sci-fi,,Michael Felker,1 h 42 m,62,5.0,6.2,11.0,102,62.0,0.0,2024,10,4
+https://www.metacritic.com/movie/the-platform-2/,The Platform 2,2024-10-04,Horror|Sci-Fi|Thriller,sci-fi,TV-MA,Galder Gaztelu-Urrutia,1 h 39 m,45,7.0,4.3,84.0,99,43.0,2.0,2024,10,4
+https://www.metacritic.com/movie/the-wild-robot/,The Wild Robot,2024-09-27,Animation|Adventure|Family|Sci-Fi,sci-fi,PG,Chris Sanders,1 h 42 m,85,46.0,8.5,733.0,102,85.0,0.0,2024,9,3
+https://www.metacritic.com/movie/megalopolis/,Megalopolis,2024-09-27,Drama|Fantasy|Sci-Fi,sci-fi,R,Francis Ford Coppola,2 h 13 m,55,60.0,4.6,191.0,133,46.0,9.0,2024,9,3
+https://www.metacritic.com/movie/omni-loop/,Omni Loop,2024-09-20,Drama|Sci-Fi,sci-fi,,Bernardo Britto,1 h 47 m,68,10.0,4.9,12.0,107,49.0,19.0,2024,9,3
+https://www.metacritic.com/movie/the-substance/,The Substance,2024-09-20,Drama|Horror|Sci-Fi,sci-fi,R,Coralie Fargeat,2 h 20 m,78,57.0,7.2,998.0,140,72.0,6.0,2024,9,3
+https://www.metacritic.com/movie/transformers-one/,Transformers One,2024-09-20,Animation|Action|Adventure|Family|Fantasy|Sci-Fi,sci-fi,PG,Josh Cooley,1 h 44 m,65,31.0,8.0,354.0,104,80.0,-15.0,2024,9,3
+https://www.metacritic.com/movie/uglies/,Uglies,2024-09-13,Action|Adventure|Drama|Fantasy|Sci-Fi,sci-fi,PG-13,McG,1 h 40 m,34,15.0,4.3,71.0,100,43.0,-9.0,2024,9,3
+https://www.metacritic.com/movie/slingshot-2024/,Slingshot,2024-08-30,Mystery|Sci-Fi|Thriller,sci-fi,R,Mikael Håfström,1 h 49 m,52,15.0,5.0,23.0,109,50.0,2.0,2024,8,3
+https://www.metacritic.com/movie/afraid/,AfrAId,2024-08-30,Horror|Mystery|Sci-Fi|Thriller,sci-fi,PG-13,Chris Weitz,2 h 3 m,28,15.0,4.2,50.0,123,42.0,-14.0,2024,8,3
+https://www.metacritic.com/movie/alien-romulus/,Alien: Romulus,2024-08-16,Horror|Sci-Fi|Thriller,sci-fi,R,Fede Alvarez,1 h 59 m,64,57.0,7.0,1126.0,119,70.0,-6.0,2024,8,3
+https://www.metacritic.com/movie/jackpot!/,Jackpot!,2024-08-15,Action|Comedy|Sci-Fi,sci-fi,R,Paul Feig,1 h 46 m,41,21.0,5.2,58.0,106,52.0,-11.0,2024,8,3
+https://www.metacritic.com/movie/watchmen-chapter-i/,Watchmen: Chapter I,2024-08-13,Animation|Action|Drama|Mystery|Sci-Fi,sci-fi,R,Brandon Vietti,1 h 23 m,71,5.0,6.5,26.0,83,65.0,6.0,2024,8,3
+https://www.metacritic.com/movie/borderlands/,Borderlands,2024-08-09,Action|Adventure|Comedy|Sci-Fi|Thriller,sci-fi,PG-13,Eli Roth,1 h 42 m,26,36.0,3.3,425.0,102,33.0,-7.0,2024,8,3
+https://www.metacritic.com/movie/deadpool-wolverine/,Deadpool & Wolverine,2024-07-26,Action|Adventure|Comedy|Sci-Fi,sci-fi,R,Shawn Levy,2 h 8 m,56,58.0,7.9,2133.0,128,79.0,-23.0,2024,7,3
+https://www.metacritic.com/movie/lumina/,Lumina,2024-07-12,Adventure|Horror|Sci-Fi,sci-fi,R,Gino McKoy,2 h,6,4.0,5.8,21.0,120,58.0,-52.0,2024,7,3
+https://www.metacritic.com/movie/despicable-me-4/,Despicable Me 4,2024-07-03,Animation|Adventure|Comedy|Crime|Family|Sci-Fi,sci-fi,PG,Chris Renaud|Patrick Delage,1 h 35 m,52,36.0,6.1,272.0,95,61.0,-9.0,2024,7,3
+https://www.metacritic.com/movie/a-quiet-place-day-one/,A Quiet Place: Day One,2024-06-28,Drama|Horror|Sci-Fi|Thriller,sci-fi,PG-13,Michael Sarnoski,1 h 40 m,68,53.0,5.9,380.0,100,59.0,9.0,2024,6,2
+https://www.metacritic.com/movie/kalki-2898-ad/,Kalki 2898 AD,2024-06-27,Action|Adventure|Fantasy|Sci-Fi,sci-fi,,Nag Ashwin,3 h,65,8.0,7.8,86.0,180,78.0,-13.0,2024,6,2
+https://www.metacritic.com/movie/ultraman-rising/,Ultraman: Rising,2024-06-14,Animation|Action|Adventure|Comedy|Family|Fantasy|Sci-Fi,sci-fi,PG,Shannon Tindle|John Aoshima,1 h 57 m,66,14.0,8.2,53.0,117,82.0,-16.0,2024,6,2
+https://www.metacritic.com/movie/under-paris/,Under Paris,2024-06-05,Action|Horror|Sci-Fi|Thriller,sci-fi,TV-MA,Xavier Gens,1 h 41 m,57,6.0,4.3,65.0,101,43.0,14.0,2024,6,2
+https://www.metacritic.com/movie/atlas/,Atlas,2024-05-24,Action|Adventure|Drama|Sci-Fi|Thriller,sci-fi,PG-13,Brad Peyton,1 h 58 m,37,27.0,5.1,166.0,118,51.0,-14.0,2024,5,2
+https://www.metacritic.com/movie/furiosa-a-mad-max-saga/,Furiosa: A Mad Max Saga,2024-05-24,Action|Adventure|Sci-Fi,sci-fi,R,George Miller,2 h 28 m,79,64.0,7.2,806.0,148,72.0,7.0,2024,5,2
+https://www.metacritic.com/movie/kingdom-of-the-planet-of-the-apes/,Kingdom of the Planet of the Apes,2024-05-10,Action|Adventure|Drama|Sci-Fi|Thriller,sci-fi,PG-13,Wes Ball,2 h 25 m,66,57.0,7.0,379.0,145,70.0,-4.0,2024,5,2
+https://www.metacritic.com/movie/mars-express/,Mars Express,2024-05-03,Animation|Action|Mystery|Sci-Fi|Thriller,sci-fi,,Jérémie Périn,1 h 25 m,76,7.0,7.7,69.0,85,77.0,-1.0,2024,5,2
+https://www.metacritic.com/movie/rebel-moon-part-2-the-scargiver/,Rebel Moon Part 2: The Scargiver,2024-04-19,Action|Adventure|Drama|Fantasy|Sci-Fi,sci-fi,R,Zack Snyder,2 h 2 m,35,28.0,3.9,261.0,122,39.0,-4.0,2024,4,2
+https://www.metacritic.com/movie/sting/,Sting,2024-04-12,Comedy|Horror|Sci-Fi|Thriller,sci-fi,R,Kiah Roache-Turner,1 h 31 m,57,16.0,5.4,43.0,91,54.0,3.0,2024,4,2
+https://www.metacritic.com/movie/arcadian/,Arcadian,2024-04-12,Action|Drama|Horror|Sci-Fi|Thriller,sci-fi,R,Benjamin Brewer,1 h 32 m,57,23.0,5.3,60.0,92,53.0,4.0,2024,4,2
+https://www.metacritic.com/movie/the-greatest-hits/,The Greatest Hits,2024-04-05,Comedy|Drama|Music|Romance|Sci-Fi,sci-fi,PG-13,Ned Benson,1 h 34 m,50,15.0,5.9,20.0,94,59.0,-9.0,2024,4,2
+https://www.metacritic.com/movie/the-beast-2023/,The Beast,2024-04-05,Drama|Romance|Sci-Fi|Thriller,sci-fi,,Bertrand Bonello,2 h 26 m,80,35.0,6.3,63.0,146,63.0,17.0,2024,4,2
+https://www.metacritic.com/movie/godzilla-x-kong-the-new-empire/,Godzilla x Kong: The New Empire,2024-03-29,Action|Adventure|Fantasy|Sci-Fi|Thriller,sci-fi,PG-13,Adam Wingard,1 h 55 m,47,51.0,6.7,459.0,115,67.0,-20.0,2024,3,1
+https://www.metacritic.com/movie/ghostbusters-frozen-empire/,Ghostbusters: Frozen Empire,2024-03-22,Action|Adventure|Comedy|Fantasy|Sci-Fi,sci-fi,PG-13,Gil Kenan,1 h 55 m,46,50.0,5.6,333.0,115,56.0,-10.0,2024,3,1
+https://www.metacritic.com/movie/the-animal-kingdom/,The Animal Kingdom,2024-03-15,Adventure|Drama|Fantasy|Horror|Mystery|Sci-Fi,sci-fi,,Thomas Cailley,2 h 8 m,69,17.0,5.7,24.0,128,57.0,12.0,2024,3,1
+https://www.metacritic.com/movie/spaceman-2024/,Spaceman,2024-03-01,Adventure|Drama|Romance|Sci-Fi,sci-fi,R,Johan Renck,1 h 47 m,55,35.0,6.4,110.0,107,64.0,-9.0,2024,3,1
+https://www.metacritic.com/movie/dune-part-two/,Dune: Part Two,2024-03-01,Action|Adventure|Drama|Sci-Fi,sci-fi,PG-13,Denis Villeneuve,3 h 15 m,79,62.0,8.4,1795.0,195,84.0,-5.0,2024,3,1
+https://www.metacritic.com/movie/code-8-part-ii/,Code 8: Part II,2024-02-28,Action|Crime|Drama|Sci-Fi|Thriller,sci-fi,TV-MA,Jeff Chan,1 h 40 m,40,4.0,5.1,22.0,100,51.0,-11.0,2024,2,1
+https://www.metacritic.com/movie/monolith/,Monolith,2024-02-16,Drama|Horror|Mystery|Sci-Fi|Thriller,sci-fi,R,Matt Vesely,1 h 35 m,61,5.0,5.7,14.0,95,57.0,4.0,2024,2,1
+https://www.metacritic.com/movie/molli-and-max-in-the-future/,Molli and Max in the Future,2024-02-09,Comedy|Romance|Sci-Fi,sci-fi,,Michael Lukk Litwak,1 h 33 m,70,9.0,7.8,17.0,93,78.0,-8.0,2024,2,1
+https://www.metacritic.com/movie/she-is-conann/,She Is Conann,2024-02-02,Action|Fantasy|Sci-Fi,sci-fi,,Bertrand Mandico,1 h 45 m,74,7.0,4.5,11.0,105,45.0,29.0,2024,2,1
+https://www.metacritic.com/movie/skin-deep-2022/,Skin Deep,2024-02-02,Drama|Fantasy|Romance|Sci-Fi,sci-fi,,Alex Schaad,1 h 43 m,81,7.0,5.8,11.0,103,58.0,23.0,2024,2,1
+https://www.metacritic.com/movie/badland-hunters/,Badland Hunters,2024-01-26,Action|Adventure|Crime|Drama|Mystery|Sci-Fi|Thriller,sci-fi,TV-MA,Heo Myeong Haeng,1 h 47 m,54,4.0,5.4,18.0,107,54.0,0.0,2024,1,1
+https://www.metacritic.com/movie/iss/,I.S.S.,2024-01-19,Sci-Fi|Thriller,sci-fi,R,Gabriela Cowperthwaite,1 h 35 m,53,36.0,4.9,46.0,95,49.0,4.0,2024,1,1
+https://www.metacritic.com/movie/the-kitchen-2023/,The Kitchen,2024-01-19,Action|Adventure|Drama|Sci-Fi|Thriller,sci-fi,R,Daniel Kaluuya|Kibwe Tavares,1 h 44 m,66,24.0,5.3,20.0,104,53.0,13.0,2024,1,1
+https://www.metacritic.com/movie/aquaman-and-the-lost-kingdom/,Aquaman And The Lost Kingdom,2023-12-22,Action|Adventure|Fantasy|Sci-Fi,sci-fi,PG-13,James Wan,2 h 4 m,42,43.0,5.5,350.0,124,55.0,-13.0,2023,12,4
+https://www.metacritic.com/movie/rebel-moon-part-1-a-child-of-fire/,Rebel Moon Part 1: A Child of Fire,2023-12-15,Action|Adventure|Drama|Fantasy|Sci-Fi,sci-fi,PG-13,Zack Snyder,2 h 13 m,31,40.0,4.8,628.0,133,48.0,-17.0,2023,12,4
+https://www.metacritic.com/movie/concrete-utopia/,Concrete Utopia,2023-12-08,Action|Adventure|Drama|Sci-Fi|Thriller,sci-fi,,Taehwa Um,2 h 10 m,73,16.0,6.3,22.0,130,63.0,10.0,2023,12,4
+https://www.metacritic.com/movie/poor-things/,Poor Things,2023-12-08,Comedy|Drama|Romance|Sci-Fi,sci-fi,R,Yorgos Lanthimos,2 h 21 m,88,62.0,6.9,688.0,141,69.0,19.0,2023,12,4
+https://www.metacritic.com/movie/godzilla-minus-one/,Godzilla Minus One,2023-12-01,Action|Adventure|Drama|Horror|Sci-Fi,sci-fi,PG-13,Takashi Yamazaki,2 h 4 m,81,34.0,8.6,757.0,124,86.0,-5.0,2023,12,4
+https://www.metacritic.com/movie/the-hunger-games-the-ballad-of-songbirds-and-snakes/,The Hunger Games: The Ballad of Songbirds and Snakes,2023-11-17,Action|Adventure|Sci-Fi,sci-fi,PG-13,Francis Lawrence,2 h 37 m,54,53.0,5.7,435.0,157,57.0,-3.0,2023,11,4
+https://www.metacritic.com/movie/the-marvels/,The Marvels,2023-11-10,Action|Adventure|Sci-Fi,sci-fi,PG-13,Nia DaCosta,1 h 45 m,50,57.0,3.8,939.0,105,38.0,12.0,2023,11,4
+https://www.metacritic.com/movie/fingernails/,Fingernails,2023-10-27,Drama|Romance|Sci-Fi,sci-fi,R,Christos Nikou,1 h 53 m,63,30.0,5.9,19.0,113,59.0,4.0,2023,10,4
+https://www.metacritic.com/movie/foe/,Foe,2023-10-06,Drama|Romance|Sci-Fi|Thriller,sci-fi,R,Garth Davis,1 h 48 m,44,34.0,5.6,30.0,108,56.0,-12.0,2023,10,4
+https://www.metacritic.com/movie/totally-killer/,Totally Killer,2023-10-06,Comedy|Horror|Mystery|Sci-Fi,sci-fi,R,Nahnatchka Khan,1 h 46 m,62,17.0,5.7,106.0,106,57.0,5.0,2023,10,4
+https://www.metacritic.com/movie/the-creator/,The Creator,2023-09-29,Action|Adventure|Drama|Sci-Fi|Thriller,sci-fi,PG-13,Gareth Edwards,2 h 13 m,63,54.0,6.3,417.0,133,63.0,0.0,2023,9,3
+https://www.metacritic.com/movie/paw-patrol-the-mighty-movie/,PAW Patrol: The Mighty Movie,2023-09-29,Animation|Action|Adventure|Comedy|Crime|Family|Fantasy|Sci-Fi,sci-fi,PG,Cal Brunker,1 h 32 m,49,11.0,6.7,40.0,92,67.0,-18.0,2023,9,3
+https://www.metacritic.com/movie/no-one-will-save-you/,No One Will Save You,2023-09-22,Horror|Mystery|Sci-Fi|Thriller,sci-fi,PG-13,Brian Duffield,1 h 33 m,60,16.0,6.4,133.0,93,64.0,-4.0,2023,9,3
+https://www.metacritic.com/movie/spy-kids-armageddon/,Spy Kids: Armageddon,2023-09-22,Action|Adventure|Comedy|Family|Mystery|Sci-Fi,sci-fi,PG,Robert Rodriguez,1 h 48 m,55,10.0,4.5,28.0,108,45.0,10.0,2023,9,3
+https://www.metacritic.com/movie/landscape-with-invisible-hand/,Landscape with Invisible Hand,2023-08-18,Comedy|Drama|Sci-Fi,sci-fi,R,Cory Finley,1 h 45 m,53,23.0,6.0,9.0,105,60.0,-7.0,2023,8,3
+https://www.metacritic.com/movie/blue-beetle/,Blue Beetle,2023-08-18,Action|Adventure|Sci-Fi|Thriller,sci-fi,PG-13,Angel Manuel Soto,2 h 7 m,61,52.0,5.8,438.0,127,58.0,3.0,2023,8,3
+https://www.metacritic.com/movie/aporia/,Aporia,2023-08-11,Drama|Sci-Fi,sci-fi,R,Jared Moshe,1 h 44 m,60,11.0,6.3,9.0,104,63.0,-3.0,2023,8,3
+https://www.metacritic.com/movie/jules/,Jules,2023-08-11,Comedy|Drama|Sci-Fi,sci-fi,PG-13,Marc Turtletaub,1 h 30 m,57,14.0,6.5,32.0,90,65.0,-8.0,2023,8,3
+https://www.metacritic.com/movie/the-pod-generation/,The Pod Generation,2023-08-11,Comedy|Romance|Sci-Fi,sci-fi,PG-13,Sophie Barthes,1 h 41 m,60,23.0,5.4,13.0,101,54.0,6.0,2023,8,3
+https://www.metacritic.com/movie/lola-2022/,LOLA,2023-08-04,Sci-Fi|War,sci-fi,,Andrew Legge,1 h 19 m,67,7.0,7.0,7.0,79,70.0,-3.0,2023,8,3
+https://www.metacritic.com/movie/meg-2-the-trench/,Meg 2: The Trench,2023-08-04,Action|Adventure|Horror|Sci-Fi|Thriller,sci-fi,PG-13,Ben Wheatley,1 h 56 m,40,38.0,4.6,200.0,116,46.0,-6.0,2023,8,3
+https://www.metacritic.com/movie/teenage-mutant-ninja-turtles-mutant-mayhem/,Teenage Mutant Ninja Turtles: Mutant Mayhem,2023-08-02,Animation|Action|Adventure|Comedy|Crime|Family|Fantasy|Sci-Fi,sci-fi,PG,Jeff Rowe|Kyler Spears,1 h 39 m,74,47.0,6.0,375.0,99,60.0,14.0,2023,8,3
+https://www.metacritic.com/movie/the-venture-bros-radiant-is-the-blood-of-the-baboon-heart/,The Venture Bros.: Radiant Is the Blood of the Baboon Heart,2023-07-21,Animation|Action|Adventure|Comedy|Fantasy|Sci-Fi,sci-fi,R,Christopher McCulloch,1 h 23 m,84,4.0,7.5,11.0,83,75.0,9.0,2023,7,3
+https://www.metacritic.com/movie/bird-box-barcelona/,Bird Box Barcelona,2023-07-14,Horror|Mystery|Sci-Fi|Thriller,sci-fi,TV-MA,David Pastor|Àlex Pastor,1 h 50 m,47,22.0,4.2,39.0,110,42.0,5.0,2023,7,3
+https://www.metacritic.com/movie/they-cloned-tyrone/,They Cloned Tyrone,2023-07-14,Comedy|Mystery|Sci-Fi|Thriller,sci-fi,R,Juel Taylor,2 h 2 m,74,27.0,6.6,87.0,122,66.0,8.0,2023,7,3
+https://www.metacritic.com/movie/biosphere/,Biosphere,2023-07-07,Comedy|Drama|Fantasy|Mystery|Romance|Sci-Fi,sci-fi,,Mel Eslyn,1 h 46 m,59,17.0,5.3,8.0,106,53.0,6.0,2023,7,3
+https://www.metacritic.com/movie/indiana-jones-and-the-dial-of-destiny/,Indiana Jones and the Dial of Destiny,2023-06-30,Action|Adventure|Sci-Fi,sci-fi,PG-13,James Mangold,2 h 22 m,58,65.0,4.7,836.0,142,47.0,11.0,2023,6,2
+https://www.metacritic.com/movie/nimona/,Nimona,2023-06-23,Animation|Action|Adventure|Comedy|Drama|Family|Fantasy|Sci-Fi|Thriller,sci-fi,PG,Nick Bruno|Troy Quane,1 h 41 m,75,17.0,7.5,243.0,101,75.0,0.0,2023,6,2
+https://www.metacritic.com/movie/the-flash/,The Flash,2023-06-16,Action|Adventure|Fantasy|Sci-Fi,sci-fi,PG-13,Andy Muschietti,2 h 24 m,55,55.0,5.3,737.0,144,53.0,2.0,2023,6,2
+https://www.metacritic.com/movie/asteroid-city/,Asteroid City,2023-06-16,Comedy|Drama|Romance|Sci-Fi,sci-fi,PG-13,Wes Anderson,1 h 44 m,76,60.0,6.8,278.0,104,68.0,8.0,2023,6,2
+https://www.metacritic.com/movie/transformers-rise-of-the-beasts/,Transformers: Rise of the Beasts,2023-06-09,Action|Adventure|Sci-Fi,sci-fi,PG-13,Steven Caple Jr.,2 h 7 m,42,51.0,5.5,367.0,127,55.0,-13.0,2023,6,2
+https://www.metacritic.com/movie/spider-man-across-the-spider-verse/,Spider-Man: Across the Spider-Verse,2023-06-02,Animation|Action|Adventure|Family|Fantasy|Sci-Fi,sci-fi,PG,Joaquim Dos Santos|Kemp Powers|Justin K. Thompson,2 h 20 m,86,60.0,8.5,1870.0,140,85.0,1.0,2023,6,2
+https://www.metacritic.com/movie/will-o-the-wisp/,Will-o'-the-Wisp,2023-05-26,Comedy|Fantasy|Musical|Romance|Sci-Fi,sci-fi,,João Pedro Rodrigues,1 h 7 m,72,7.0,2.0,4.0,67,20.0,52.0,2023,5,2
+https://www.metacritic.com/movie/hypnotic/,Hypnotic,2023-05-12,Action|Drama|Mystery|Sci-Fi|Thriller,sci-fi,R,Robert Rodriguez,1 h 32 m,53,31.0,5.2,83.0,92,52.0,1.0,2023,5,2
+https://www.metacritic.com/movie/crater/,Crater,2023-05-12,Adventure|Drama|Sci-Fi,sci-fi,PG,Kyle Patrick Alvarez,1 h 45 m,65,13.0,4.8,25.0,105,48.0,17.0,2023,5,2

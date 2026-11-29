@@ -1,0 +1,10 @@
+# Ambiente virtual e Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sistema operacional e IDE
+.DS_Store
+Thumbs.db
+.vscode/
